@@ -1,0 +1,21 @@
+# Runs the tests for every pull request and every change of main. They need no data and no key.
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    # On Linux the search library also downloads several gigabytes for graphics cards.
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked
+      - run: uv run -m unittest

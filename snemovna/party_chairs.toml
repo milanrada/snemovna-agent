@@ -1,0 +1,73 @@
+# Chairs of the parties in the Chamber since the start of this term (4 October 2025).
+# psp.cz doesn't have them, so we keep them here by hand. When a chair changes, fill in "until" and add the new one.
+# Dates can be only a year, or a year and a month, if we don't know the day.
+checked = 2026-12-23
+
+[[chairs]]
+party = "ANO"
+name = "Andrej Babiš"
+since = "2012"
+link = "https://www.anobudelip.cz/cs/zpravy/babis-se-znovu-stal-predsedou-hnuti-ano.-koalice-by-pry-mela-navrhnout-spolecneho-prezidentskeho-kandidata"
+
+[[chairs]]
+party = "ODS"
+name = "Petr Fiala"
+since = "2014-01-18"
+until = "2026-01-17"
+link = "https://www.ods.cz/clanek/6445-predsedou-ods-zvolen-petr-fiala"
+
+[[chairs]]
+party = "ODS"
+name = "Martin Kupka"
+since = "2026-01-17"
+link = "https://www.ods.cz/clanek/27932-martin-kupka-zvolen-predsedou-obcanske-demokraticke-strany"
+
+[[chairs]]
+party = "STAN"
+name = "Vít Rakušan"
+since = "2019-04"
+link = "https://www.ceskenoviny.cz/zpravy/2674054"
+
+[[chairs]]
+party = "Piráti"
+name = "Zdeněk Hřib"
+since = "2024-11-09"
+link = "https://www.pirati.cz/jak-pirati-pracuji/predsedou-piratu-byl-zvolen-zdenek-hrib/"
+
+[[chairs]]
+party = "SPD"
+name = "Tomio Okamura"
+since = "2015"
+link = "https://spd.cz/hnuti-spd-si-zvolilo-sve-vedeni-a-je-pripravene-uspet-ve-vsech-volbach/"
+
+[[chairs]]
+party = "KDU-ČSL"
+name = "Marek Výborný"
+since = "2024-10-19"
+until = "2026-04-24"
+link = "https://www.kdu.cz/aktualne/zpravy/sjezd-kdu-csl-2024-na-sjezdu-kdu-csl-bylo-zvoleno"
+
+[[chairs]]
+party = "KDU-ČSL"
+name = "Jan Grolich"
+since = "2026-04-24"
+link = "https://www.kdu.cz/aktualne/zpravy/lidovci-zvolili-nove-vedeni-predsedou-kdu-csl-je-j"
+
+[[chairs]]
+party = "TOP 09"
+name = "Markéta Pekarová Adamová"
+since = "2019-11-24"
+until = "2025-11-08"
+link = "https://www.top09.cz/o-nas/celostatni-snemy/snem-2019/predsedkyni-top-09-se-stala-marketa-pekarova-adamova-26589.html"
+
+[[chairs]]
+party = "TOP 09"
+name = "Matěj Ondřej Havel"
+since = "2025-11-08"
+link = "https://www.top09.cz/o-nas/celostatni-snemy/snem-2025/vedeni-top-09-omladlo-predsedou-je-matej-ondrej-havel-32664.html"
+
+[[chairs]]
+party = "Motoristé sobě"
+name = "Petr Macinka"
+since = "at least 2024-12-07"
+link = "https://motoristesobe.cz/novi-clenove-dostanou-slevu-na-benzin-predsedou-motoristu-je-macinka-1411"

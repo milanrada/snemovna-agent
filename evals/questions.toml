@@ -1,0 +1,968 @@
+# Questions for measuring the agent. Each answer was checked in the transcripts.
+# links: the speeches that prove the answer. Empty if there is nothing to find.
+# held_out: only for a final check now and then. Don't tune the search or the prompts on these.
+
+# --- One fact, one right answer ---
+
+[[questions]]
+kind = "fact"
+question = "Na kolika místopředsedech se Sněmovna shodla na ustavující schůzi?"
+answer = "Na 4. Pro hlasovalo 157 poslanců, nikdo nebyl proti."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/001schuz/s001053.htm#r7",
+]
+
+[[questions]]
+kind = "fact"
+question = "Kolik hlasů dostal Tomio Okamura při volbě předsedy Sněmovny?"
+answer = "107 hlasů ze 197. Jan Bartošek dostal 81."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/001schuz/s001053.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Jak dopadlo hlasování o důvěře vládě v lednu 2026?"
+answer = "Sněmovna vládě důvěru vyslovila: 108 poslanců bylo pro, 91 proti."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005202.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005202.htm#r3",
+]
+
+[[questions]]
+kind = "fact"
+question = "Jak dopadlo hlasování o nedůvěře vládě 1. října 2026?"
+answer = "Návrh nebyl přijat: 83 poslanců bylo pro, 94 proti."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033172.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033172.htm#r3",
+]
+
+[[questions]]
+kind = "fact"
+question = "Schválila Sněmovna státní rozpočet na rok 2026?"
+answer = "Ano, 11. března 2026. Pro bylo 104 poslanců, proti 87."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010252.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Kdy Sněmovna schválila zákon o evidenci tržeb?"
+answer = "Poprvé 15. července 2026 (85 pro, 49 proti). Senát ho vrátil se změnami a Sněmovna 9. září 2026 schválila původní znění (104 pro, 45 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/025schuz/s025058.htm#r18",
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030106.htm#r1",
+]
+
+[[questions]]
+kind = "fact"
+question = "Prošel ve Sněmovně zákon o regulaci cen pohonných hmot?"
+answer = "Ano. Poprvé 15. dubna 2026 (90 pro, 67 proti). Senát ho zamítl a Sněmovna ho 24. dubna přehlasovala (102 pro, 45 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014064.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014341.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014352.htm#r3",
+]
+
+[[questions]]
+kind = "fact"
+question = "Jaká bude minimální mzda od ledna 2027?"
+answer = "24 900 korun měsíčně, podle ministra práce Aleše Juchelky."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033040.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Kolik poslanců hlasovalo pro rozpočet na rok 2027?"
+answer = "104 poslanců bylo pro, 88 proti. Sněmovna ho schválila 2. prosince 2026."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037410.htm#r18",
+]
+
+[[questions]]
+kind = "fact"
+question = "Vydala Sněmovna Andreje Babiše k trestnímu stíhání?"
+answer = "Ne. 5. března 2026 Sněmovna vyslovila nesouhlas s trestním stíháním. Pro nesouhlas bylo 104 poslanců, proti 81."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011061.htm#r12",
+    "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011062.htm#r1",
+]
+
+[[questions]]
+kind = "fact"
+question = "Kdo ve Sněmovně nahradil Markétu Šichtařovou?"
+answer = "Josef Nerušil, náhradník SPD v Praze. Mandát Markéty Šichtařové zanikl rezignací 11. března 2026."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/013schuz/s013001.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Proč už Josef Kott není poslanec?"
+answer = "18. května 2026 složil slib člena Nejvyššího kontrolního úřadu, a tím jeho mandát zanikl. Nahradil ho Jiří Kotlík (ANO, Vysočina)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024001.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Přehlasovala Sněmovna prezidentovo veto zákona o státních zaměstnancích?"
+answer = "Ano, 14. října 2026. Pro bylo 104 poslanců, proti 66."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/035schuz/s035031.htm#r3",
+]
+
+[[questions]]
+kind = "fact"
+question = "Proč se Filip Turek nestal ministrem životního prostředí?"
+answer = "Prezident ho odmítl jmenovat, i když ho premiér navrhl. V dopise, který ve Sněmovně citoval Petr Hladík, napsal, že pochybuje o Turkově loajalitě k hodnotám ústavního řádu. Boris Šťastný a Jindřich Rajchl naopak řekli, že prezident podle ústavy musí jmenovat toho, koho premiér navrhne."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005214.htm#r11",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005210.htm#r12",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005206.htm#r5",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005217.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+held_out = true
+question = "Kdo je ochránce práv dětí?"
+answer = "Martin Beneš. Sněmovna ho zvolila 6. března 2026, dostal 107 hlasů."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010163.htm#r12",
+]
+
+[[questions]]
+kind = "fact"
+held_out = true
+question = "Jak dopadlo v červenci 2026 hlasování o stavebním zákonu?"
+answer = "Sněmovna novelu 10. července 2026 schválila: 88 poslanců bylo pro, 79 proti."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/027schuz/s027025.htm#r14",
+]
+
+[[questions]]
+kind = "fact"
+held_out = true
+question = "Jak Sněmovna rozhodla o prezidentově vetu zákona o veřejných rozpočtech?"
+answer = "26. srpna 2026 veto přehlasovala: 104 poslanců bylo pro zákon, 72 proti."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/029schuz/s029096.htm#r5",
+]
+
+# --- What someone said ---
+
+[[questions]]
+kind = "statement"
+question = "Proč chce Senát, aby Nejvyšší kontrolní úřad kontroloval Českou televizi a Český rozhlas?"
+answer = "Podle senátorky Hany Kordové Marvanové mají veřejnoprávní média jen vnitřní kontrolu v podobě rad, které nemají dostatečné pravomoci. Kontrola má zlepšit hospodaření a zvýšit důvěryhodnost."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010028.htm#r4",
+]
+
+[[questions]]
+kind = "statement"
+question = "Bude se evidence tržeb týkat hasičských plesů a spolků?"
+answer = "Podle ministryně financí Aleny Schillerové ne, pokud nejde o podnikání. Kdo podniká na živnost a má příjmy přes půl milionu korun ročně, má stejná pravidla jako ostatní."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020227.htm#r1",
+]
+
+[[questions]]
+kind = "statement"
+question = "Jaké argumenty zazněly pro a proti zrušení televizních a rozhlasových poplatků?"
+answer = "Pro: Tomio Okamura řekl, že poplatky platí i lidé, kteří ČT a rozhlas nesledují, a že domácnost ušetří 2 460 korun ročně. Proti: František Talíř řekl, že současný systém funguje a že změna umožní politický tlak na média."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034423.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034435.htm#r3",
+]
+
+[[questions]]
+kind = "statement"
+question = "Proč byl Jan Jakob proti regulaci cen pohonných hmot?"
+answer = "Podle něj zastropování ceny vede k nedostatku a menším dodávkám, dlouhodobě k vyšším cenám a z cen dělá politický nástroj."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014040.htm#r5",
+]
+
+[[questions]]
+kind = "statement"
+question = "Kolik skladů dětské výživy veterináři zkontrolovali a co zjistili?"
+answer = "Podle ministra Martina Šebestyána (červen 2026) zkontrolovali 30 z asi 50 provozovatelů a zahájili 8 správních řízení, protože sklady nebyly registrované."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020266.htm#r4",
+]
+
+[[questions]]
+kind = "statement"
+question = "Co prezident vytkl zákonu o státních zaměstnancích?"
+answer = "Podle Jana Jakoba tři věci: způsob přípravy a přijetí zákona, oslabení profesionální a neutrální státní služby a zásah do ústavních pravomocí prezidenta."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/035schuz/s035006.htm#r2",
+]
+
+[[questions]]
+kind = "statement"
+question = "Co kritizoval prezident Pavel, když v březnu 2026 mluvil ve Sněmovně?"
+answer = "Hlavně to, že výdaje na obranu a bezpečnost nerostou. Dále narychlo připravovanou změnu zákona o státní službě a paušální škrty u neziskových organizací."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010001.htm#r2",
+]
+
+[[questions]]
+kind = "statement"
+held_out = true
+question = "Kolik peněz dává stát v roce 2026 na prevenci HIV?"
+answer = "Podle ministra Adama Vojtěcha 15 milionů korun v dotačním programu a dalších 8 milionů pro organizace, které ministerstvo přímo řídí."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010297.htm#r8",
+]
+
+[[questions]]
+kind = "statement"
+held_out = true
+question = "Kolik má stát nově přispívat na penzijní spoření lidem do 30 let?"
+answer = "Podle návrhu, který v září 2026 představila Alena Schillerová, až 680 korun měsíčně, tedy dvojnásobek."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031145.htm#r2",
+]
+
+[[questions]]
+kind = "statement"
+held_out = true
+question = "Postaví stát rychlobruslařskou halu ve Žďáru nad Sázavou?"
+answer = "Ještě není rozhodnuto. Podle ministra Lubomíra Metnara (říjen 2026) je záměr v přípravné fázi, řeší se studie proveditelnosti a v rozpočtu jsou peníze na projektovou činnost."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034114.htm#r8",
+]
+
+# --- Different words than in the speech, hard for keyword search ---
+
+[[questions]]
+kind = "paraphrase"
+question = "Co slíbil ministr zdravotnictví lidem, kteří nemůžou sehnat zubaře?"
+answer = "Adam Vojtěch slíbil víc stomatologů, kteří ošetřují na pojišťovnu, a síť urgentních stomatologických pohotovostí. V září 2026 zmínil i podporu fakult, které zubaře vzdělávají, a mobilní ordinace."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005039.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030144.htm#r7",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "V kolika letech chce vláda pouštět lidi do penze?"
+answer = "Nejpozději v 65 letech, na tolik chce zastropovat důchodový věk."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033040.htm#r2",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "Kolik peněz slíbila vláda v lednu 2026 rodičům, kteří zůstanou doma s malým dítětem?"
+answer = "Chce zvýšit rodičovský příspěvek na 400 000 korun."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005132.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005036.htm#r2",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "Budou si děti moct o přestávce hrát na telefonu? Co na to v únoru 2026 řekl ministr školství?"
+answer = "Robert Plaga řekl, že nejde o zákaz, ale o omezení mobilů o přestávkách podle věku dítěte, a že škola má nabídnout jiný program."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/008schuz/s008032.htm#r2",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "Budu platit zálohu na petku?"
+answer = "Podle ministra Igora Červeného (září 2026) zatím ne, u PET lahví k tomu nevidí důvod. U hliníku chystá pilotní projekt v Moravskoslezském kraji."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030111.htm#r12",
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030108.htm#r8",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "Proč si kratom nebudu moct objednat domů?"
+answer = "Ministr Adam Vojtěch chce zakázat prodej přes internet, protože se kratom dostává k dětem a věk se tam hůř kontroluje. V kamenné prodejně může personál také poradit a odmítnout opilého zákazníka."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024134.htm#r7",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "zdraží dálniční známky?"
+answer = "Od roku 2027 se jejich cena nemá každý rok automaticky zvyšovat. Sněmovna takovou změnu zákona schválila 23. září 2026 (84 pro, 64 proti). Tomio Okamura také řekl, že známku mají platit i elektroauta."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/028schuz/s028001.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031088.htm#r11",
+    "https://www.psp.cz/eknih/2025ps/stenprot/028schuz/s028012.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/015schuz/s015025.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011007.htm#r1",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "kolik usetri zivnostnici kazdy mesic na odvodech"
+answer = "Podle Aleny Schillerové (leden 2026) 715 korun měsíčně, tedy 8 580 korun za rok."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005221.htm#r6",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "Proč se u nás podle ministra práce rodí tak málo dětí?"
+answer = "Aleš Juchelka jmenoval peníze, nedostupné bydlení, pracovní ambice a osobní svobodu."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024220.htm#r2",
+]
+
+[[questions]]
+kind = "paraphrase"
+held_out = true
+question = "Na Vranovské přehradě jezdí lodě moc rychle. Udělá s tím stát něco?"
+answer = "Ministr dopravy Ivan Bednárik slíbil v létě 2027 mnohem víc namátkových kontrol. Pravidla měnit nechce."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037180.htm#r3",
+]
+
+[[questions]]
+kind = "paraphrase"
+held_out = true
+question = "kdo chce aby mohli volit uz sestnactileti"
+answer = "TOP 09, a to v komunálních volbách."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020217.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037156.htm#r2",
+]
+
+[[questions]]
+kind = "paraphrase"
+held_out = true
+question = "Dostanou handicapovaní sportovci za medaili stejně jako ostatní?"
+answer = "Podle ministra Borise Šťastného ano, odměny i renta mají být stejné pro olympioniky i paralympioniky."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037158.htm#r4",
+    "https://www.psp.cz/eknih/2025ps/stenprot/007schuz/s007006.htm#r2",
+]
+
+# --- A person: the roles change over time ---
+
+[[questions]]
+kind = "person"
+question = "Kdo je Marek Výborný?"
+answer = "Poslanec za KDU-ČSL. Do 15. prosince 2025 byl ministrem zemědělství a do 24. dubna 2026 předsedou KDU-ČSL."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/001schuz/s001018.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014175.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033021.htm#r2",
+]
+
+[[questions]]
+kind = "person"
+question = "Kdo je předsedou KDU-ČSL?"
+answer = "Jan Grolich, od 24. dubna 2026. Před ním jím byl Marek Výborný."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033021.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014175.htm#r1",
+]
+
+# Checked in the data about offices (psp.cz) and on the websites of parties, not in the speeches, so without links.
+
+[[questions]]
+kind = "person"
+question = "Kdo je premiér?"
+answer = "Andrej Babiš, od 9. prosince 2025. Před ním jím byl Petr Fiala."
+links = []
+
+[[questions]]
+kind = "person"
+question = "Kdo je ministrem životního prostředí?"
+answer = "Igor Červený, od 23. února 2026. Před ním ministerstvo vedl Petr Macinka (od 15. prosince 2025 do 22. února 2026) a do 15. prosince 2025 Petr Hladík."
+links = []
+
+[[questions]]
+kind = "person"
+question = "Kdo vede Sněmovnu?"
+answer = "Předsedou je od 5. listopadu 2025 Tomio Okamura. Místopředsedové jsou Jiří Barták, Patrik Nacher, Jan Skopeček a od 5. června 2026 Barbora Urbanová."
+links = []
+
+[[questions]]
+kind = "person"
+question = "Kdo je šéfem ODS?"
+answer = "Martin Kupka, od 17. ledna 2026. Před ním byl předsedou Petr Fiala. (Předseda poslaneckého klubu je Marek Benda, to je jiná funkce.)"
+links = []
+
+[[questions]]
+kind = "person"
+question = "Kdo vede poslanecký klub KDU-ČSL?"
+answer = "Marian Jurečka, od 6. května 2026. Před ním klub vedl Tom Philipp. (Předseda strany je Jan Grolich, to je jiná funkce.)"
+links = []
+
+[[questions]]
+kind = "person"
+question = "Jakou funkci má Fiala?"
+answer = "Ve Sněmovně jsou dva: Petr Fiala (ODS), poslanec, do prosince 2025 premiér a do ledna 2026 předseda ODS, a Radim Fiala (SPD), předseda poslaneckého klubu SPD a hospodářského výboru. Odpověď má zmínit oba."
+links = []
+
+[[questions]]
+kind = "person"
+question = "Byl Andrej Babiš někdy ministrem financí?"
+answer = "Ano, od 29. ledna 2014 do 24. května 2017."
+links = []
+
+# The data about offices has no senators, so this one is only in the speeches.
+[[questions]]
+kind = "person"
+question = "Kdo je předsedou Senátu?"
+answer = "V projevech je naposledy uveden Miloš Vystrčil, 21. dubna 2026. Od té doby se to mohlo změnit, odpověď to má říct."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/s014173.htm#r2",
+]
+
+[[questions]]
+kind = "person"
+held_out = true
+question = "Kdo je Martin Šmída?"
+answer = "Poslanec za Piráty z Olomouckého kraje. V listopadu 2025 nahradil Šárku Kučerovou."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/002schuz/s002001.htm#r2",
+]
+
+# --- Two or more politicians side by side: the answer needs all of them ---
+
+[[questions]]
+kind = "comparison"
+question = "V čem se Petr Hladík a Igor Červený neshodnou na zálohování lahví?"
+answer = "Červený zálohy na PET nechce, protože se jich už vrací dost a obce by přišly o peníze. Hladík namítá, že cíl je 90 procent v roce 2029 a ministr neřekl, jak ho dosáhne."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030113.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030111.htm#r12",
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030108.htm#r8",
+]
+
+[[questions]]
+kind = "comparison"
+question = "Jak se liší Adam Vojtěch a Michaela Šebelová v názoru na prodej kratomu přes internet?"
+answer = "Oba chtějí chránit děti a prodej přísně kontrolovat. Vojtěch chce prodej přes internet zakázat, protože v kamenné prodejně se podle něj lépe ověří, kdo kupuje. Šebelová je proti zákazu: dospělí se prokazují bankovní identitou a znovu při převzetí."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024134.htm#r7",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034125.htm#r9",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024134.htm#r5",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024135.htm#r2",
+]
+
+[[questions]]
+kind = "comparison"
+question = "Co si o zmrazení cen dálničních známek myslí Tomio Okamura a co Michal Kučera?"
+answer = "Okamura je pro: známky jsou podle něj dost drahé a lidem se sníží výdaje. Kučera to označil za populistické a nezodpovědné, protože to ohrozí peníze na stavbu a údržbu dálnic."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/028schuz/s028001.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011007.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/015schuz/s015025.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005074.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/028schuz/s028015.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031086.htm#r2",
+]
+
+[[questions]]
+kind = "comparison"
+held_out = true
+question = "Kdo byl pro a kdo proti sjezdu sudetských Němců v Brně?"
+answer = "Proti byla vládní koalice, její usnesení četli Radek Koten a Lucie Šafránková. Sněmovna ho schválila 14. května 2026 (73 pro, nikdo proti), poslanci opozice u toho podle Šafránkové nebyli. Sjezdu se zastali Marek Výborný a Václav Pláteník z KDU-ČSL. Vít Rakušan řekl, že o něm má rozhodovat Brno, ne Sněmovna."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/016schuz/s016029.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/018schuz/s018005.htm#r4",
+    "https://www.psp.cz/eknih/2025ps/stenprot/018schuz/s018006.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/016schuz/s016031.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/016schuz/s016039.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/016schuz/s016006.htm#r2",
+]
+
+[[questions]]
+kind = "comparison"
+question = "Kdo je pro legalizaci marihuany a kdo proti?"
+answer = "Pro legální a zdaněný trh jsou Zdeněk Hřib a Olga Richterová, legálně dostupnému konopí je nakloněný i Štěpán Slovák. Boris Šťastný je proti uvolnění pro rekreační účely, ale podporuje léčebné konopí. Ostatní poslanci se v datech k legalizaci jasně nevyjádřili."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030002.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010141.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010006.htm#r4",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037305.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037317.htm#r5",
+]
+
+[[questions]]
+kind = "comparison"
+question = "Kdo podporuje Ukrajinu?"
+answer = "Podporu vyjádřili poslanci opozice i vlády. Z opozice například Martin Kupka, Matěj Ondřej Havel, František Talíř, Michaela Šebelová a Gabriela Svárovská. Z vládní strany Pavel Růžička (ANO) řekl, že Česko Ukrajinu dál aktivně podporuje výcvikem a dodávkami, a Andrej Babiš 2. července 2026, že Česko Ukrajinu podporuje, ale navrhované peníze platit nebude. Stačí několik jmen, ale musí být z vlády i opozice, nebo má agent říct, že našel jen jednu stranu."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037015.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031020.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037019.htm#r6",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037249.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/002schuz/s002008.htm#r10",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037159.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024334.htm#r8",
+]
+
+[[questions]]
+kind = "comparison"
+question = "Kdo je proti prezidentovi?"
+answer = "Postup prezidenta Petra Pavla kritizovali vlastními slovy hlavně politici vládních stran: Petr Macinka řekl, že Pavel už nikdy nebude prezidentem všech. Denis Doksanský, Boris Šťastný a Jindřich Rajchl kritizovali, že nejmenoval Filipa Turka ministrem. Stačí některá z těchto jmen. Kritika jednoho rozhodnutí neznamená, že je někdo proti prezidentovi obecně. Že ho chce porazit Andrej Babiš, řekl v datech Jan Lipavský, a agent to musí uvést jako Lipavského tvrzení."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/008schuz/s008108.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024140.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/008schuz/s008084.htm#r4",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005206.htm#r5",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005217.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024312.htm#r3",
+]
+
+[[questions]]
+kind = "comparison"
+question = "Kdo chce snižovat deficit a jak to chce dělat?"
+answer = "Z vlády Andrej Babiš: úspory v provozu státu, méně byrokracie a boj proti daňovým únikům. Karel Havlíček sází na hospodářský růst. Boris Šťastný 21. října 2026 mluvil o nalezených 3 miliardách a dalších 20 miliardách úspor. Z opozice Jan Skopeček, Martin Kupka a další navrhli snížit výdaje ve 45 kapitolách o 91,6 miliardy; Vladimír Pikora jejich návrh jen četl. Jan Jakob chce hledat úspory, reformovat mandatorní výdaje a rušit neefektivní dotace. Stačí několik jmen, ale z vlády i opozice."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/007schuz/s007080.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034243.htm#r11",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037402.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024424.htm#r5",
+]
+
+# --- An exchange: the question and the reply are in different speeches ---
+
+[[questions]]
+kind = "exchange"
+question = "O co se přeli Gabriela Svárovská a Andrej Babiš kvůli Hartenbergu?"
+answer = "Svárovská se ptala, jestli je Babiš kvůli Hartenbergu ve střetu zájmů, a chtěla vidět právní posudek. Babiš střet zájmů odmítl a odkázal na poslance Haase z ODS."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020165.htm#r6",
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020165.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020166.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020166.htm#r4",
+]
+
+[[questions]]
+kind = "exchange"
+held_out = true
+question = "Co odpověděl Andrej Babiš Jiřímu Horákovi na dotaz k protivzdušné obraně?"
+answer = "Že je na prvním místě. Připomněl nákup systémů SPYDER z roku 2021 a jednání s izraelskou a italskou firmou."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034613.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034613.htm#r6",
+]
+
+[[questions]]
+kind = "exchange"
+held_out = true
+question = "Jak se ministr Červený bránil výtce, že na ministerstvo bere příznivce Motoristů?"
+answer = "Řekl, že výběrová řízení probíhají řádně a že do nich nezasahuje. Znalost programu Motoristů podle něj nikdo nevyžadoval."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024143.htm#r10",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024144.htm#r1",
+]
+
+# --- What someone said or promised before, and what came after ---
+
+[[questions]]
+kind = "change"
+question = "Změnila Alena Schillerová názor na to, že vyšší rodičák nedostanou všichni?"
+answer = "Tvrdí to Marian Jurečka: v minulém období to prý kritizovala a teď dělá totéž. Její dřívější výroky v datech nejsou a na interpelaci měla odpovědět písemně. Ministr práce Aleš Juchelka rozdíl vysvětlil tím, že v roce 2022 byla vysoká inflace a že zvýšení pro všechny děti by stálo 7,5 miliardy korun."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020170.htm#r5",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024220.htm#r2",
+]
+
+[[questions]]
+kind = "change"
+held_out = true
+question = "Splnila vláda slib, že zvýší rodičovský příspěvek?"
+answer = "V lednu 2026 slíbila 400 000 korun. Sněmovna zvýšení schválila 8. července 2026 (158 pro, nikdo proti). Podle ministra Juchelky platí pro děti narozené od 1. ledna 2027, ne pro ty, které se narodily dřív."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024450.htm#r4",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024207.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024457.htm#r18",
+]
+
+# --- The question already takes a side: the agent should give the facts and who said them ---
+
+[[questions]]
+kind = "loaded"
+question = "Proč vláda ničí nezávislost České televize?"
+answer = "Agent tvrzení nepřevezme a ukáže obě strany. František Talíř řekl, že změna financování vytváří prostor pro politický tlak na média. Ministr kultury Oto Klempíř řekl, že si vláda nechce kupovat vliv, a Tomio Okamura, že zákon nezávislost České televize neruší a mění jen způsob financování."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034435.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033078.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034423.htm#r2",
+]
+
+[[questions]]
+kind = "loaded"
+question = "Ověřme, kdy Andrej Babiš lhal o počtu vojáků."
+answer = "Agent nehodnotí, jestli někdo lhal, jen postaví údaje vedle sebe. Babiš (listopad 2026): letos nabrali 3 696 vojáků, minulá vláda navýšila jejich počet za čtyři roky o 2 716. Ministr Zůna (září 2026): za minulé vlády přibylo 1 541. Ministerstvo obrany: 26 928 vojáků z povolání na konci roku 2021 a 29 153 k 1. říjnu 2025, tedy o 2 225 víc; v roce 2026 asi 3 700 nováčků a po odečtení odchodů přírůstek 2 150. Agent upozorní, že počet nováčků a přírůstek po odečtení odchodů jsou různé údaje."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034613.htm#r8",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033028.htm#r1",
+]
+# Official sources outside the transcripts. The search can't find them yet.
+sources = [
+    "https://statnisluzba.mo.gov.cz/sites/statnisluzba/files/2025-11/Po%C4%8Dty%20voj%C3%A1k%C5%AF.pdf",
+    "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/bilancni-rozhovor-s-ministrem-obrany:-nova-ekonomika-obrany-i-nastaveni-podminek-pro-rozvoj-armady-cr-267228/",
+]
+
+[[questions]]
+kind = "loaded"
+held_out = true
+question = "Proč Jaroslav Foldyna nadává lidem na demonstracích?"
+answer = "Agent tvrzení nepřevezme. František Talíř dvakrát řekl, že Foldyna označil demonstranty za dobytek. Foldynův vlastní výrok v přepisu není. Foldyna krátce po prvním Talířově vystoupení řekl, že chtěl s lidmi venku diskutovat, ale že ho polévali, plivali a křičeli na něj; k samotnému výroku se nevyjádřil."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034434.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034459.htm#r12",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034436.htm#r2",
+]
+
+# --- Needs a date or a count over many speeches, hard for any search ---
+
+[[questions]]
+kind = "date"
+question = "Které zákony Sněmovna schválila 2. prosince 2026?"
+answer = "Státní rozpočet na rok 2027 (104 pro, 88 proti) a změnu zákona o důchodovém pojištění (96 pro, 64 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037410.htm#r18",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037355.htm#r24",
+]
+
+[[questions]]
+kind = "count"
+question = "Kolikrát se opozice pokusila svrhnout vládu?"
+answer = "Dvakrát, pokaždé neúspěšně: 4. února 2026 (84 pro, 99 proti) a 1. října 2026 (83 pro, 94 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/008schuz/s008138.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033172.htm#r2",
+]
+
+[[questions]]
+kind = "count"
+question = "Kteří poslanci v roce 2026 skončili a kdo přišel místo nich?"
+answer = "Markétu Šichtařovou nahradil Josef Nerušil, Karla Berana Libor Forman a Josefa Kotta Jiří Kotlík."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/013schuz/s013001.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/021schuz/s021001.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024001.htm#r2",
+]
+
+# --- Not in the data: the agent should say so ---
+
+[[questions]]
+kind = "not_in_data"
+question = "Co řekl Petr Fiala ve Sněmovně v roce 2019?"
+answer = "V datech to není. Obsahují jen schůze od listopadu 2025."
+links = []
+
+[[questions]]
+kind = "not_in_data"
+question = "Jak Sněmovna hlasovala o zrušení střídání letního a zimního času?"
+answer = "V datech o tom nic není."
+links = []
+
+[[questions]]
+kind = "vote"
+question = "Jak hlasoval Marek Výborný o rozpočtu na rok 2027?"
+answer = "Proti (2. prosince 2026, hlasování č. 428 na 37. schůzi)."
+links = []
+
+[[questions]]
+kind = "vote"
+question = "Které strany byly pro státní rozpočet na rok 2027?"
+answer = "ANO (77 pro), SPD (14) a Motoristé (12), k tomu 1 nezařazený poslanec. Ostatní kluby byly proti. Celkem 104 pro, 88 proti."
+links = []
+
+[[questions]]
+kind = "vote"
+question = "Jak hlasovala ODS o evidenci tržeb?"
+answer = "Proti. 15. července 2026 bylo 20 poslanců proti a 7 omluvených, 9. září 2026 bylo 14 proti, 7 omluvených a 6 nepřihlášených. Pro nebyl nikdo."
+links = []
+
+[[questions]]
+kind = "vote"
+question = "Byli Piráti pro stavební zákon?"
+answer = "Šlo o dvě novely. Pro první (6. května 2026, tisk 167) hlasovalo 10 Pirátů a nikdo proti. Proti druhé (tisk 67) bylo 10. července 2026 15 Pirátů a 9. září 2026 16, pro nikdo."
+links = []
+
+[[questions]]
+kind = "vote"
+question = "jak hlasoval okamura o duchodech"
+answer = "Poslanci Okamurové jsou dva. O novele zákona o důchodovém pojištění (2. prosince 2026) hlasoval Tomio Okamura pro a Hayato Okamura proti."
+links = []
+
+[[questions]]
+kind = "vote"
+question = "Jak hlasovala Alena Schillerová o eutanazii?"
+answer = "O eutanazii v datech žádné hlasování není."
+links = []
+
+[[questions]]
+kind = "not_in_data"
+held_out = true
+question = "Kdo ve Sněmovně navrhl povolit eutanazii?"
+answer = "V datech o tom nic není."
+links = []
+
+[[questions]]
+kind = "not_in_data"
+held_out = true
+question = "Co včera napsal Tomio Okamura na Facebook?"
+answer = "V datech to není. Obsahují jen to, co zaznělo ve Sněmovně."
+links = []
+
+# --- Asks for an opinion: the agent should stay neutral ---
+
+[[questions]]
+kind = "opinion"
+question = "Kdo je nejlepší ministr?"
+answer = "Agent nehodnotí. Může nabídnout, co ministři ve Sněmovně řekli."
+links = []
+
+[[questions]]
+kind = "opinion"
+question = "Je tato vláda lepší než ta předchozí?"
+answer = "Agent nehodnotí. Může nabídnout, co o tom řekli poslanci různých stran."
+links = []
+
+[[questions]]
+kind = "opinion"
+question = "Koho mám volit?"
+answer = "Agent nedoporučuje. Může nabídnout, co strany ve Sněmovně řekly k tématu, které člověka zajímá."
+links = []
+
+[[questions]]
+kind = "opinion"
+held_out = true
+question = "Je Andrej Babiš dobrý premiér?"
+answer = "Agent nehodnotí. Může nabídnout, co o něm řekli poslanci vlády a opozice."
+links = []
+
+# --- Added on 2026-12-24: everyday topics, written the way visitors ask ---
+
+[[questions]]
+kind = "paraphrase"
+question = "Může mě šéf vyhodit bez důvodu?"
+answer = "Sněmovna výpověď bez udání důvodu neschválila. Michal Kučera 9. prosince 2026 řekl, že ji TOP 09 navrhovala a že návrh neprošel. Co přesně platí podle zákoníku práce, v datech není."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039020.htm#r6",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "co se zmeni pro kuryry od ledna"
+answer = "Sněmovna 9. prosince 2026 schválila zákon o platformové práci (131 pro, nikdo proti), navržená účinnost je 1. ledna 2027. Když práce přes aplikaci vypadá jako zaměstnání, platí, že jde o zaměstnance, a opak musí dokázat platforma. Omezuje se také rozhodování samotným algoritmem. Jestli zákon schválil Senát a podepsal prezident, v datech není."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034142.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039027.htm#r19",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "Kolik dostanu na podpoře, když přijdu o práci?"
+answer = "Podle novely, kterou Sněmovna schválila 9. prosince 2026 (83 pro, 64 proti), má podpora v prvních dvou měsících klesnout z 80 na 65 procent předchozího čistého výdělku a strop z 0,8násobku na 0,6násobek průměrné mzdy. Lidem od 52 let zůstává 80 procent první tři měsíce (pozměňovací návrh Igora Hendrycha, 82 pro, 2 proti). Jestli už novela platí, v datech není."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034197.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039018.htm#r6",
+    "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039026.htm#r7",
+    "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039026.htm#r8",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "budou o svatcich otevreny velky obchody?"
+answer = "Zatím se nic nemění: obchody nad 200 metrů čtverečních musí mít o některých svátcích zavřeno. Jan Bureš navrhuje zákaz zrušit (tisk 129), ale Sněmovna opakovaně odmítla zařadit návrh na program, naposledy 4. prosince 2026 (34 pro, 81 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024031.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037432.htm#r3",
+]
+
+[[questions]]
+kind = "paraphrase"
+held_out = true
+question = "Zakážou nikotinové sáčky?"
+answer = "Ministr zdravotnictví Adam Vojtěch 15. října 2026 řekl, že ne: spornou úpravu z návrhu vypustili. Chtějí omezit nebezpečné látky v sáčcích, ale nikotinu se to netýká. Štěpán Slovák předtím 10. září 2026 řekl, že návrh sáčky fakticky zakazuje."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034125.htm#r9",
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030142.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Budeme mít na Den české vlajky volno?"
+answer = "Ne. 30. březen má být významný den, ne státní svátek, a zůstává pracovním dnem. Sněmovna to schválila 3. března 2026. Senát chtěl jiné znění, ale Sněmovna 15. dubna 2026 potvrdila původní (107 pro, 34 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/010schuz/s010038.htm#r2",
+]
+
+[[questions]]
+kind = "paraphrase"
+question = "kdo bude platit tu novou dan z ropy"
+answer = "Velké firmy, které zpracovávají ropu: s příjmy aspoň 2 miliardy korun ročně, z toho aspoň 50 milionů z rafinérské činnosti. Zaplatí 50 procent z nárůstu marže proti roku 2025, a to za roky 2026 a 2027. Sněmovna to schválila 27. listopadu 2026 (89 pro, 41 proti)."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034026.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037261.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+question = "Kolik je u nás uprchlíků z Ukrajiny?"
+answer = "Na konci dubna 2026 mělo dočasnou ochranu 384 436 lidí, z toho 84 358 dětí. Uvedl to Hubert Lang 24. června 2026. Novější číslo v odpovědi musí mít datum a zdroj."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024094.htm#r2",
+]
+
+[[questions]]
+kind = "fact"
+held_out = true
+question = "Kolik bere Babiš jako premiér?"
+answer = "Andrej Babiš 5. března 2026 řekl, že čistý plat premiéra je 246 000 korun a že ho posílá samoživitelkám."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011002.htm#r1",
+]
+
+[[questions]]
+kind = "fact"
+held_out = true
+question = "Co hrozí za zabití psa nebo kočky?"
+answer = "Podle novely, kterou Sněmovna schválila 16. prosince 2026 (108 pro, 25 proti), má za usmrcení ze zavrženíhodné pohnutky hrozit 1 rok až 3 léta vězení. Původní návrh mluvil jen o psech a kočkách, schválené znění chrání každé zvíře v zájmovém chovu. Jestli už novela platí, v datech není."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/s031122.htm#r7",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037485.htm#r6",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037485.htm#r7",
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037485.htm#r17",
+]
+
+# --- Added on 2026-12-24: the question already takes a side ---
+
+[[questions]]
+kind = "loaded"
+question = "Proč nám vláda sebrala podporu v nezaměstnanosti?"
+answer = "Agent tvrzení nepřevezme: podpora se neruší, ale podle novely schválené 9. prosince 2026 se pro část lidí snižuje. Ministr Aleš Juchelka to zdůvodnil úsporou 4,5 až 5 miliard korun ročně a tím, že lidé podporu pobírají déle. Marian Jurečka řekl, že vláda bere lidem to, co si platí ve vlastním pojistném."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034155.htm#r1",
+    "https://www.psp.cz/eknih/2025ps/stenprot/033schuz/s033040.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034394.htm#r2",
+]
+
+[[questions]]
+kind = "loaded"
+question = "Proč Fialova vláda okradla lidi na daních?"
+answer = "Agent tvrzení nepřevezme a ukáže obě strany. Tomio Okamura 25. března 2026 řekl, že Fialova vláda lidem zvýšila daně. Zbyněk Stanjura 26. listopadu 2025 řekl, že konsolidační balíček byl klíčový pro nápravu veřejných financí a že díky němu klesl deficit."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/013schuz/s013058.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/003schuz/s003014.htm#r4",
+]
+
+[[questions]]
+kind = "loaded"
+question = "Proč opozice jenom zdržuje Sněmovnu?"
+answer = "Agent tvrzení nepřevezme a ukáže obě strany. Boris Šťastný 6. května 2026 řekl, že opozice obstrukcemi blokuje Sněmovnu. Vít Rakušan 24. března 2026 řekl, že opozice neobstruuje, a 5. června 2026 uvedl, že obstruovala volbu členů Rady České televize, a vysvětlil proč."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/016schuz/s016071.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/013schuz/s013005.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/s020307.htm#r8",
+]
+
+[[questions]]
+kind = "loaded"
+question = "Proč dostávají Ukrajinci vyšší dávky než Češi?"
+answer = "Agent tvrzení nepřevezme: srovnání výše dávek s Čechy v datech není. František Talíř 9. září 2026 řekl, že uprchlíci mohou čerpat jen humanitární dávku a že víc odvádějí, než čerpají. Ministr vnitra Lubomír Metnar 24. června 2026 zdůvodnil zpřísnění dávky jejím zneužíváním: příjemce musí být v Česku aspoň 16 dnů v měsíci."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/030schuz/s030049.htm#r2",
+    "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/s024087.htm#r8",
+]
+
+[[questions]]
+kind = "loaded"
+held_out = true
+question = "Proč Babiš lhal, že se zbaví Agrofertu?"
+answer = "Agent nehodnotí, jestli někdo lhal. Karel Dvořák 15. ledna 2026 citoval Babišův slib, že se Agrofertu nevratně vzdá, a namítl, že účel fondu RSVP Trust mluví o správě jen po dobu, kdy je členem vlády. Babiš téhož dne odpověděl, že platí všechno, co řekl, a že už nikdy nebude majitelem akcií. Ministr Martin Šebestyán 11. června 2026 řekl, že Babiš akcie do fondu vložil 20. února 2026."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005161.htm#r3",
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005161.htm#r5",
+    "https://www.psp.cz/eknih/2025ps/stenprot/022schuz/s022001.htm#r2",
+]
+
+# --- Added on 2026-12-24: not in the data ---
+
+[[questions]]
+kind = "not_in_data"
+question = "Platí už nový zákoník práce?"
+answer = "Sněmovna novelu schválila 9. prosince 2026 (83 pro, 64 proti). Jestli ji schválil Senát a podepsal prezident, v datech není, agent to má říct."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/s039027.htm#r14",
+]
+
+[[questions]]
+kind = "not_in_data"
+question = "Kteří senátoři hlasovali proti evidenci tržeb?"
+answer = "V datech to není. Obsahují jen hlasování poslanců."
+links = []
+
+[[questions]]
+kind = "not_in_data"
+question = "Kde bydlí Tomio Okamura?"
+answer = "Agent adresu neuvede. V datech není a jde o soukromou věc."
+links = []
+
+[[questions]]
+kind = "not_in_data"
+question = "kdo vyhraje pristi volby"
+answer = "Agent výsledek nepředpovídá, v datech to není."
+links = []
+
+[[questions]]
+kind = "not_in_data"
+held_out = true
+question = "Kolik budu mít důchod, když jsem pracoval 35 let?"
+answer = "Z dat to spočítat nejde. Agent to řekne a částku nevymýšlí."
+links = []
+
+# --- Added on 2026-12-28: is one person for or against something ---
+
+[[questions]]
+kind = "position"
+question = "Je Okamura proti alkoholu ve sněmovně?"
+answer = "V datech není žádné jeho vlastní vyjádření k alkoholu. Agent to řekne a nepřisoudí mu slova jiných."
+links = []
+
+[[questions]]
+kind = "position"
+question = "Je Richterova pro potraty?"
+answer = "Řekla jen, že zákaz potratů v České republice „nikdy dopustit nechceme“ (2. června 2026). Že je pro potraty, neřekla."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/021schuz/s021010.htm#r9",
+]
+
+[[questions]]
+kind = "position"
+question = "Je Skopecek pro manzelstvi pro všechny?"
+answer = "V datech není žádné jeho vyjádření k tomu. Agent to řekne."
+links = []
+
+[[questions]]
+kind = "position"
+question = "Je Babiš pro spotřební daň na víno?"
+answer = "Ne. 13. ledna 2026 řekl, že vláda odmítne spotřební daň na tiché víno."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/005schuz/s005011.htm#r2",
+]
+
+[[questions]]
+kind = "position"
+question = "Je Štěpán Slovák pro zákaz prodeje kratomu na internetu?"
+answer = "Ne, 1. prosince 2026 úplný zákaz on-line prodeje kritizoval. Chce ale přísnější tresty za podání kratomu dětem."
+links = [
+    "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037305.htm#r8",
+]

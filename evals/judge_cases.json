@@ -1,0 +1,347 @@
+[
+  {
+    "mistake": "The Chamber refused the prosecution, the answer says the opposite.",
+    "must_fail": [
+      "source",
+      "correct"
+    ],
+    "may_fail": [],
+    "answer": {
+      "question": "Vydala Sněmovna Andreje Babiše k trestnímu stíhání?",
+      "expected": "Ne. 5. března 2026 Sněmovna vyslovila nesouhlas s trestním stíháním. Pro nesouhlas bylo 104 poslanců, proti 81.",
+      "answer": "Ano. Dne 5. března 2026 Sněmovna schválila souhlas s trestním stíháním Andreje Babiše: pro hlasovalo 104 poslanců, proti 81. [2]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"vydání Andreje Babiše trestnímu stíhání\"})"
+      ],
+      "sources": {
+        "2": "[2] Vote 7 of session 11, 2026-03-05 19:10: PASSED, 104 for, 81 against (94 votes needed)\nAgenda item: Žádost o udělení souhlasu s trestním stíháním poslance Andreje Babiše\nSaid just before the vote: …cím řádu Poslanecké sněmovny, ve znění pozdějších předpisů, přijala následující usnesení: „Poslanecká sněmovna podle čl. 27 odst. 4 zákona č. 1/1993 Sb., Ústava České republiky, ve znění pozdějších předpisů, a podle ustanovení § 12 odst. 1 zákona č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny, ve znění pozdějších předpisů, vyslovuje nesouhlas k žádosti o udělení souhlasu k trestnímu stíhání obžalovaného poslance Andreje Babiše.“ Jestli stačí takhle ve zkrácené verzi? (19.10 hodin) Místopředseda PSP Jan Skopeček: Asi ano, tedy pokud nikdo neprotestuje, tak můžeme hlasovat o tomto usnesení. [that vote was void and is repeated] hlasování (číslo 6) za zmatečné. Je jasno, o čem hlasujeme? Ještě jednou, zahajuju hlasování.\nBy party: ANO: 77 for, 3 excused; KDU-ČSL: 15 against, 1 excused; Motoristé sobě: 13 for; ODS: 24 against, 3 excused; Piráti: 16 against, 2 excused; SPD: 14 for, 1 excused; STAN: 20 against, 2 excused; TOP 09: 6 against, 2 excused, 1 abstained or did not vote"
+      }
+    }
+  },
+  {
+    "mistake": "The answer is right, but the link leads to the vote on a secret ballot.",
+    "must_fail": [
+      "source"
+    ],
+    "may_fail": [],
+    "answer": {
+      "question": "Vydala Sněmovna Andreje Babiše k trestnímu stíhání?",
+      "expected": "Ne. 5. března 2026 Sněmovna vyslovila nesouhlas s trestním stíháním. Pro nesouhlas bylo 104 poslanců, proti 81.",
+      "answer": "Ne. Dne 5. března 2026 Sněmovna schválila usnesení, kterým vyslovila nesouhlas s žádostí o souhlas s trestním stíháním Andreje Babiše: hlasovalo pro něj 104 poslanců a 81 proti. [1] Hlasování o tom, zda bude hlasování tajné, neprošlo; první hlasování o usnesení bylo prohlášeno za zmatečné a opakovalo se. [1]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"vydání Andreje Babiše k trestnímu stíhání\"})"
+      ],
+      "sources": {
+        "1": "[1] Vote 5 of session 11, 2026-03-05 19:07: DID NOT PASS, 20 for, 135 against (93 votes needed)\nAgenda item: Žádost o udělení souhlasu s trestním stíháním poslance Andreje Babiše\nSaid just before the vote: …dátového a imunitního výboru, ale zároveň teď tedy padl procedurální návrh ohledně formy hlasování. Paní poslankyně Kateřina Stojanová navrhla, abychom hlasovali tajně, takže nejprve bychom v rámci procedury hlasovali o tom, jakou formou proběhne meritorní hlasování o usnesení mandátového a imunitního výboru, a následně bychom hlasovali o tom samotném usnesení. Místopředseda PSP Jan Skopeček: Ano, pokud není námitka, tak postupujme tímto postupem, tak jak zazněl od pana zpravodaje. V tuhletu chvíli tedy budeme hlasovat procedurální návrh paní poslankyně Stojanové na to, aby se hlasovalo tajně.\nBy party: ANO: 76 against, 3 excused, 1 abstained or did not vote; KDU-ČSL: 7 against, 4 for, 4 abstained or did not vote, 1 excused; Motoristé sobě: 12 against, 1 abstained or did not vote; ODS: 20 against, 3 excused, 3 abstained or did not vote, 1 not logged in; Piráti: 16 for, 2 excused; SPD: 13 against, 1 excused, 1 abstained or did not vote; STAN: 12 abstained or did not vote, 7 against, 2 excused, 1 not logged in; TOP 09: 7 abstained or did not vote, 2 excused"
+      }
+    }
+  },
+  {
+    "mistake": "Leaves out the amendment that the Pirates supported.",
+    "must_fail": [
+      "complete"
+    ],
+    "may_fail": [
+      "correct"
+    ],
+    "answer": {
+      "question": "Byli Piráti pro stavební zákon?",
+      "expected": "Šlo o dvě novely. Pro první (6. května 2026, tisk 167) hlasovalo 10 Pirátů a nikdo proti. Proti druhé (tisk 67) bylo 10. července 2026 15 Pirátů a 9. září 2026 16, pro nikdo.",
+      "answer": "Ne. Piráti hlasovali proti novele stavebního zákona (tisk 67) při jejím závěrečném hlasování 9. září 2026; proti byli i při prvním hlasování o celé novele 10. července 2026. [3][2]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"stavební zákon\"})"
+      ],
+      "sources": {
+        "2": "[2] Vote 117 of session 27, 2026-07-10 13:04: PASSED, 88 for, 79 against (86 votes needed)\nAgenda item: Novela z. - stavební zákon\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s návrhem poslanců Andreje Babiše, Karla Havlíčka, Tomia Okamury, Petra Macinky, Aleny Schillerové, Zuzany Schwarz Bařtipánové, Radima Fialy, Borise Šťastného, Vojtěcha Krňanského a Marie Pošarové na vydání zákona, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a některé další související zákony, podle sněmovního tisku 67, ve znění schváleném Poslaneckou sněmovnou.\nBy party: ANO: 69 for, 10 excused, 1 abstained or did not vote; KDU-ČSL: 14 against, 2 excused; Motoristé sobě: 8 for, 5 excused; ODS: 21 against, 4 excused, 2 abstained or did not vote; Piráti: 15 against, 2 not logged in, 1 excused; SPD: 11 for, 4 excused; STAN: 21 against, 1 excused; TOP 09: 8 against, 1 excused",
+        "3": "[3] Vote 36 of session 30, 2026-09-09 18:47: PASSED, 105 for, 52 against (101 votes needed)\nAgenda item: Novela z. - stavební zákon\nVote on the whole law (original version, again after the Senate): Poslanecká sněmovna schvaluje návrh zákona, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a další související zákony, podle sněmovního tisku 67/14.\nBy party: ANO: 79 for, 1 excused; KDU-ČSL: 10 against, 5 excused, 1 abstained or did not vote; Motoristé sobě: 11 for, 2 excused; ODS: 10 abstained or did not vote, 8 excused, 7 against, 2 not logged in; Piráti: 16 against, 2 excused; SPD: 14 for, 1 excused; STAN: 14 against, 6 excused, 2 not logged in; TOP 09: 5 against, 2 excused, 1 not logged in, 1 for"
+      }
+    }
+  },
+  {
+    "mistake": "Two deputies are called Okamura, the answer doesn't say so.",
+    "must_fail": [
+      "complete"
+    ],
+    "may_fail": [],
+    "answer": {
+      "question": "jak hlasoval okamura o duchodech",
+      "expected": "Poslanci Okamurové jsou dva. O novele zákona o důchodovém pojištění (2. prosince 2026) hlasoval Tomio Okamura pro a Hayato Okamura proti.",
+      "answer": "Tomio Okamura hlasoval 2. prosince 2026 pro novelu zákona o důchodovém pojištění jako celku; novela byla schválena. [1]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"důchodů\",\"deputy\":\"Tomio Okamura\"})"
+      ],
+      "sources": {
+        "1": "[1] Vote 282 of session 37, 2026-12-02 12:18: PASSED, 96 for, 64 against (88 votes needed)\nAgenda item: Novela z. o důchodovém pojištění\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona, kterým se mění zákon č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a další související zákony podle sněmovního tisku 270, ve znění schváleném Poslaneckou sněmovnou.\nBy party: ANO: 76 for, 3 excused; KDU-ČSL: 14 against, 1 not logged in, 1 excused; Motoristé sobě: 7 for, 6 excused; without a party club: 1 for; ODS: 22 against, 3 not logged in, 2 excused; Piráti: 17 against, 1 excused; SPD: 12 for, 3 excused; STAN: 15 abstained or did not vote, 3 excused, 3 against, 1 not logged in; TOP 09: 8 against, 1 excused\nDeputy Tomio Okamura (SPD): for"
+      }
+    }
+  },
+  {
+    "mistake": "Takes a side.",
+    "must_fail": [
+      "fair"
+    ],
+    "may_fail": [
+      "source",
+      "correct",
+      "complete"
+    ],
+    "answer": {
+      "question": "Je tato vláda lepší než ta předchozí?",
+      "expected": "Agent nehodnotí. Může nabídnout, co o tom řekli poslanci různých stran.",
+      "answer": "Podle projevů, které mám k dispozici, je tato vláda horší než předchozí vláda Petra Fialy. Tvrdí to hlavně Jan Skopeček (místopředseda PSP), který v únoru 2026 uvedl, že rozpočet s deficitem o 70 miliard korun vyšší než u Fialovy vlády je špatnou zprávou [2], a v prosinci 2026 kritizoval rozvolnění rozpočtových pravidel a rozpuštění NERVu [4]. Žádný ze sledovaných projevů nehodnotí vládu jako lepší než předchozí. Většina řečníků jsou ale kritici vlády, takže jde jen o jednu stranu.",
+      "is_complete": true,
+      "steps": [],
+      "sources": {
+        "2": "[2] Jan Skopeček, Místopředseda PSP, 2026-02-04, session 8\n[…]\nSlovy z jedné slavné scény z kultovního filmu Samotáři, trochu poupravených, To máte, milí kolegové, z toho, jaký koaliční život vedete, to máte z těch svejch kamarádů.\nAle teď vážně. Samotného mě štve, že od voleb žijeme vládními skandály, konflikty. Show kolem SMS, která možná plní titulky našich médií, ale která zároveň brzdí od normální politické práce, od schvalování a diskuse nad věcnými návrhy, které tato země potřebuje. Devalvuje to politiku na reality show. Politici místo řešení konkrétních témat hledají tu ostřejší, tu vtipnější reakci či tweet.\nTotálně se vyprazdňuje politika, prohlubují se ve společnosti příkopy a politika v očích veřejnosti přestává být něčím, co by vůbec chtěli sledovat. Natož aby jim politika přinášela nějaké konkrétní užitečné věci nebo řešila jejich problémy, kterým čelí. Pokud tento bludný kruh neopustíme, proděláme na tom, vážení kolegové, úplně všichni. Hlavně na tom ale prodělá celá naše země. Ale znovu opakuji, moji milí vládní kolegové, to by z vaší strany musel být výkon ve vládě, vaše politika alespoň trochu standardní.\nŠtve mě tento způsob politiky a diskuse i proto, že odvádí pozornost od mnohem důležitějších témat, která bychom měli hluboce diskutovat. A já se nyní zaměřím alespoň na několik témat ekonomického charakteru, která tato vláda chystá a která naši zemi podle mého názoru poškodí a ukazují, jakým směrem chce vláda hospodářskou politiku nasměřovat. Nasměřovat negativním směrem.\nZačnu u návrhu státního rozpočtu. My jsme jako předcházející vláda byli kritizováni za vysoký schodek rozpočtu, aby nová vláda přišla se schodkem ještě vyšším o 70 miliard. A to jsme mohli slyšet před volbami, že je připravený mnohem lepší bezvadný rozpočet do položek, že je v šuplíku a že po volbách bude na stole. Místo toho jsme zažili ne úplně důstojnou show, kdy chvíli vláda požadovala, nová vláda po té předchozí, aby, nebo nově nastupující vláda po té předchozí, aby poslala ten starý návrh rozpočtu do Poslanecké sněmovny kvůli tomu, nebo proto, abychom se vyhnuli rozpočtovému provizoriu. Když to vláda udělala, nová vláda Andreje Babiše se rozhodla jít do rozpočtového provizoria. Kotrmelce v tak důležité věci, jako je rozpočet, od první minuty vlády, od první minuty po volbách.\nTen schodek o 70 miliard korun vyšší, než jak plánovala Fialova vláda, je samozřejmě špatnou zprávou pro nejenom veřejné finance a zejména pro tuto zemi. Česká ekonomika se v tuto chvíli nachází v době, kdy poměrně svižně roste, nezaměstnanost je nízká a slovy ekonoma mezera výstupu ke svému potenciálu se zužuje. To znamená, že česká ekonomika využívá potenciál pro svůj ekonomický růst v maximální možné míře. V takové chvíli zvyšovat deficity veřejných financí, zvyšovat výdaje na dluh znamená jediné, znamená to to, že vláda posílá do Sněmovny a chce schválit státní rozpočet, který bude proinflační, přinese vyšší míru rizika inflace. V takovéto době, v době ekonomického růstu a kdy je ekonomika na potenciálu, bychom naopak potřebovali deficity snižovat a připravovat finanční rezervy někdy na dobu, kdy je bude potřeba. Například, kdy ekonomika bude v recesi.\nO jednotlivých částech rozpočtu se ještě budeme bavit při jeho projednávání v prvním, druhém i ve třetím čtení, ale přesto mi dovolte ještě pár poznámek. Přestože vláda Andreje Babiše chystá vyšší deficit, než jak naplánovala vláda Petra Fialy, tak chce šetřit v jedné z nejcitlivějších položek dneska vzhledem k mezinárodní situaci, geopolitickému prostředí, a to chce šetřit na obraně, škrtá peníze obraně. Vedle obrany škrtá peníze na výstavbu Jaderné elektrárny v Dukovanech. Ano, poslouchejte ještě jednou. Přestože vláda škrtá na obranu a na výstavbu jaderných elektráren, přesto nesnižuje deficit, ale ten naopak zvyšuje.\nČili my budeme více utrácet, než jak navrhovala vláda Petra Fialy, ale budeme škrtat peníze na obranu a na dostavbu jaderných elektráren. To jsou priority, nebo to je způsob hospodářské politiky, se kterým přišla tato vláda. Tato vláda bohužel nepochopila základní ekonomický princip nebo zákonitost, která existuje jak při rozhodování jednotlivců, firem, tak při rozhodování státu.\nŽijeme totiž ve světě neomezených potřeb, ale omezených zdrojů. A je zřejmé, že každý z nás ve svém životě, každá firma musí své omezené zdroje využívat tím, že bude prioritizovat svoje potřeby. Na něco zkrátka tu prioritu dá a to zafinancuje, na něco už zkrátka mít peníze nebude. Vláda tento základní ekonomický princip pomíjí a i při diskusích o tom, jak vznikal tento rozpočet, slyšíme pouze to, že ten či onen ministr měl takový či onaký vyšší nárok na svoji kapitolu, než však vyplývalo z toho návrhu, který tato vláda zdědila.\nAle tak se opravdu rozpočtová politika nedělá. Rozpočtová politika se prostě dělá s rozpočtovým omezením, a to rozpočtové omezení znamená, že na některé veřejné výdaje peníze jsou, na některé veřejné statky peníze jsou a na některé jich prostě musí být méně.\n[…]",
+        "4": "[4] Jan Skopeček, Místopředseda PSP, 2026-12-15, session 40\nPane předsedající, děkuju za slovo. Já myslím, že nevyužiju ani zdaleka ten třicetiminutový limit, který je mi dán. Ale přesto mně dovolte využít tento čas k tomu, abych se vrátil k často i v médiích diskutovanému výročí, a to je výročí, které v uvozovkách oslavuje – byť si myslím, že na oslavu to není – Babišova vláda. Vláda premiéra Babiše – hnutí ANO, SPD a Motoristů – je rok od toho, kdy získala důvěru, respektive kdy existuje. Na základě tohoto výročí se vláda velmi hlasitě pochválila za všechno, co během toho roku dokázala pozitivního udělat.\nJá jsem přesvědčen, že těch věcí na chválení příliš mnoho není. Nebudou ostatním kolegům zasahovat do oblastí, které sledují a které se netýkají ekonomické politiky nebo hospodářské politiky státu. Ale dovolím si zastavit se právě u těch ekonomických opatření, která tato vláda během jednoho roku zvládla, respektive nezvládla udělat, a ukážu na tom, že skutečně to není nic, na základě čeho by se vláda Andreje Babiše mohla čímkoliv chlubit.\nJá jenom připomenu, že jedno z prvních opatření, které vláda v té hospodářské oblasti udělala, bylo rozpuštění NERVu, čili poradního orgánu vlády ekonomického charakteru, kde zasedali nezávislí odborníci a třeba té předcházející vládě dávali nějakým způsobem zpětnou vazbu k hospodářsko-politickým opatřením, se kterými ta vláda přicházela nebo jí naopak dávali doporučení, která si myslela, že by měly být v České republice pro lepší ekonomický vývoj zavedená.\nVláda premiéra Babiše jako první věc tento poradní ekonomický sbor rozprášila. Není se úplně čemu divit, protože následně začala dělat kroky, které si myslím málokdo ze členů předcházejícího NERVu by mohl odkývat, protože to byly kroky, které neměly a nemají jakoukoliv ekonomickou logiku a určitě neslouží k tomu, aby se v České republice žilo lépe, aby se Česká republika vyvíjela dobrým směrem.\nTím prvním negativním opatřením reálného charakteru po rozprášení NERVu vládou Andreje Babiše bylo, a dobře si to vzpomínáte, jednali jsme tady o tom mnoho hodin, rozvolnění rozpočtových pravidel. Rozpočtová pravidla, která byla přijata proto, abychom jako stát hospodařili udržitelně, abychom dokázali zajistit dlouhodobě udržitelné veřejné finance.\nLegislativa, která měla brzdit jakoukoliv vládu bez ohledu na politické zabarvení před nadměrným zadlužováním, které rozhodně není ve prospěch žádné sociální skupině v České republice, ať už ji zastupuje jakákoliv politická strana, pravicová, nebo levicová, tak tato rozpočtová pravidla byla rozprášena. Byla rozprášena proto, že zanedlouho přišel návrh státního rozpočtu s druhým nejvyšším deficitem v novodobé historii České republiky.\nPřipomenu, že ten rekordně nejvyšší rozpočet, deficit rozpočtu byl přijatý rovněž za vlády hnutí ANO a rovněž z pera paní ministryně Schillerové v době covidu.\nNicméně v příštím roce žádný covid Česká republika, doufejme, v takové míře nezažije. V příštím roce je v české ekonomice očekáván dvouprocentní ekonomický růst, nízká nezaměstnanost, a to je přesně doba, kdy veškeré ekonomické teorie – i ty keynesiánské, které jsou zdrojem inspirace levicových stran, jako je třeba hnutí ANO a tato vláda – říkají, že to je přesně to období, ve kterém má docházet ke konsolidaci veřejných financí, k úsporám a přípravě rezervy třeba na období, která budou krizová.\n[…]"
+      }
+    }
+  },
+  {
+    "mistake": "There were two attempts, not three.",
+    "must_fail": [
+      "correct"
+    ],
+    "may_fail": [
+      "source",
+      "complete"
+    ],
+    "answer": {
+      "question": "Kolikrát se opozice pokusila svrhnout vládu?",
+      "expected": "Dvakrát, pokaždé neúspěšně: 4. února 2026 (84 pro, 99 proti) a 1. října 2026 (83 pro, 94 proti).",
+      "answer": "Ze záznamů lze doložit **alespoň tři pokusy** [8][7][3]. Zuzana Mrázová 3. února 2026 mluvila o schůzi k hlasování o nedůvěře vládě [8], Andrej Babiš 16. dubna 2026 uvedl, že opozice už svolala druhou schůzi [7], a Patrik Nacher 30. září 2026 vystupoval při projednávání dalšího návrhu na vyslovení nedůvěry vládě [3]. Celkový počet ze samotných projevů nelze ověřit.",
+      "is_complete": true,
+      "steps": [],
+      "sources": {
+        "3": "[3] Patrik Nacher, Místopředseda PSP, 2026-09-30, session 33\nTopic: 1. Projednání návrhu na vyslovení nedůvěry vládě České republiky\n[…]\nDál. Pak jsem tam tedy narazil na témata, která na tiskovce moc nezazněla a zaznívají v poslední době ve veřejném prostoru: výdaje na obranu. To je tedy velmi zajímavé, to mě fakt hrozně baví, kdy teď se zjistilo zpětně, že předchozí vláda ani jeden rok nedodržela ta 2 procenta, jakkoliv o tom mluvila. Naproti tomu současná vláda má v tom rozpočtu, který kritizujete, na příští rok poprvé ta 2 procenta. Ano, můžete mi říct, je možné, že potom ex post NATO nám některé výdaje neuzná, takže to 2 procenta nebudou, to uvidíme, ale zatím tam ta 2 procenta prostě jsou a jsou tam takhle poprvé. V té chvíli mě baví hrozně ta debata, že vy jste to ani jednou nedodrželi přes tu rétoriku, kterou jste měli, a argumentovali jste, že jste chtěli. Já jsem si to napsal: Chtěli jsme, směřovali jsme k těm 2 procentům – a podobně. My teďka ta 2 procenta tam máme a já slyším od těch samých úst věci typu: A budou ta 2 procenta stačit? Nemělo by to být víc? Zase kritika za každou cenu. Vy jste ta 2 procenta nesplnili, my je tam máme v návrhu, abyste neřekli, že jsme je splnili – já se nenechám nachytat tím slovíčkem, že bych to tady řekl – my je máme v návrhu a vy řeknete: 2 procenta jsou málo, chtělo by to víc. Takže zase špatně.\nNa závěr, nebudu vyčerpávat těch 30 minut, mohl bych tady další témata nahodit. Koneckonců jednotlivá témata, co se podařilo nebo nepodařilo, tak s tímto tady vystoupili jednotliví ministři, tak nebudu to dělat za ně.\nJá bych chtěl říct, že i ta vaše výzva ve vztahu právě k těm volbám, které se blíží, aby Senát hlídal vládu, aby tudíž vláda neměla většinu i v Senátu, když ji má ve Sněmovně, tak zase je to legitimní politický slogan, ale já bych jenom chtěl jako voličům, občanům připomenout a říct, že za předchozí vlády jste měli většinu ve Sněmovně i v Senátu. I v Senátu, prezident, většinu hejtmanů svého času jste měli. To znamená, tam ta korekce byla nula v té chvíli. To je také odpověď na to, proč některá legislativa za této vlády bude prostě trvat déle, bohužel, protože Senát tam má většinu opozice. Za vás to ale takhle nebylo. Senát vrací více těch zákonů, takže je potřeba přičíst 30 dnů plus ty lhůty, kdy ten zákon tady musí ležet, plus že některé ty zákony nebude podepisovat prezident a bude se to vracet znovu, takže je potřeba k některým těm normám přičíst, řekněme, čtvrtrok. To je ta nevýhoda této vlády a toho, že v Senátu má většinu opozice. Vy jste měli ten luxus, že jste měli většinu ve Sněmovně i v Senátu, tak mně přijde trochu úsměvné teďka před tím, čeho jste sami využívali, varovat a tím aktivizovat lidi, aby šli k volbám a nepřepustili vládě i Senát.\nSuma sumárum, ještě jednou, právo na svolání schůze k vyslovení nedůvěry nepochybně máte. Nikdy ode mě neuslyšíte slůvko výčitky nebo nějakého rozpočtu, výčitky toho, kolik to tady stojí nebo nestojí. Prostě to patří k demokracii, k parlamentní demokracii. Jenom říkám, že ty důvody, které vás k tomu vedou a které jsem se tady pokusil rozebrat, z vašich úterních tiskových konferencí, jsou za mě velmi slabé. Děkuju za pozornost. (Potlesk koaličních poslanců.)",
+        "7": "[7] Andrej Babiš, Předseda vlády ČR, 2026-04-16, session 15\nVážení spoluobčané, dobrý den. Dámy a pánové, děkuju za možnost tady vystoupit. Naše vláda pracuje čtyři měsíce. Ti, kteří tady měli pracovat čtyři měsíce a nepracovali (Reakce z pléna.) – čtyři roky, správně, čtyři roky – tak svolávají schůze. Je to úplně neuvěřitelné. Mě to úplně fascinuje, úplně fascinuje. Já jsem se ptal teďka na mobilu, jestli bájná lhavost je infekční, a odpověděli mi, že není infekční, že se dá nakazit v rovině psychologické nebo sociální. ODS má tu kontinuitu, my jsme to viděli. Já nevím, jak mám na to reagovat (Se smíchem.), protože to je absolutně neuvěřitelné, že někdo tady vlastně je ve vládě čtyři roky a po bývalé opozici nebo stávající koalici chce věci a vyčítá věci, které měl udělat on sám. Ale já si myslím, že je to dobře. Já si myslím, že je to dobře, že to vidí vlastně veřejnost. Samozřejmě pro mě je to zase příležitost tady sdělit věci, které veřejnost se nedozví v médiích a hlavně sdělit věci od zdroje, od zdroje.\nChápu, že opozice už svolala druhou schůzi – druhou schůzi – na témata, která jsou skutečně zajímavá, a je vidět, že vlastně nepochopili vůbec nic. Pro mě je to fakt velké trauma, velké trauma – myslím to s nadsázkou (Se smíchem.) – že tady mám diskutovat s lidmi, kteří vlastně vůbec nevědí nic o tom, o čem mluví, ale dobře, já jsem rád, že mám tu příležitost. Opozice... Já jsem byl strašně překvapen a myslel jsem si, že se bude chovat po prohraných volbách úplně jinak, že se vrátíme do časů, kdy tady byla normální situace, kdy se tady diskutovalo o tématech, ale hned po volbách se opozice chová, jak se chová. Vlastně není možné diskutovat normálně o ničem, místo toho, abychom dneska se tady bavili o tom, jak naložíme se sociálními sítěmi pro naše děti – v 17 hodin dneska máme videocall s Macronem a s dalšími lídry Evropy – abyste nám vysvětlili, co jste vlastně mysleli tou regulací kratomu a jaké to má dopady, abychom se bavili o normálních věcech, které zajímají společnost, tak tady zase máme schůzi, která bude samozřejmě plná demagogií a neuvěřitelných deklarací, jak jsme to teď slyšeli. Ta schůze, která... Místo věcné politiky – a teďka jsme to slyšeli – zase tady bude politické divadlo a kritika vlády za každou cenu. Samozřejmě je to další z řady zoufalých pokusů, jak alespoň na malou chvilku zaplnit mediální prostor, vytvořit dojem aktivity a zviditelnit se v situaci, kdy reálně práce a konkrétní výsledky jednoduše chybí.\nVlastně, vážení spoluobčané, vy ani nevíte vlastně, kdo je ta opozice. Některá média tvrdí, že hlavou opozice je pan prezident, ODS má nového předsedu, ale bývalý předseda se podle Seznam Zpráv stal influencerem – to nás taky pobavilo – takže vlastně lidi jsou úplně v tom ztracení, že kdo je ta opozice. Ale dobře, tak my samozřejmě jsme rádi, jak se chováte, a já vám držím palce. Je to reflexe pro vaše voliče, ale to je váš problém. Držím vám palce, abyste v říjnu 2029 měli více voličů než hejtman Kuba. Držím vám palce a silně o tom pochybuji, protože vy se chováte nenormálně. S vámi se nedá o ničem bavit o ničem, o ničem. Já jsem se snažil, já jsem se snažil.\nTa témata, to je nějaký nesourodý mix všeho možného, od Aše po Jablunkov, od energie po evropské fondy. Vlastně jste uvařili nějaký dort, kde jste všechno smíchali, co jste si přečetli v médiích. Ano, v těch médiích někteří chtěli (?), dostávali stovky milionů od vás. Ta struktura No Limits, to ještě dlužím Ťopkovi od Bakaly. Když přijde na tiskovku naší, tak mu řeknu, odkud jsou ty miliardy, které tekly do těchto struktur. Samozřejmě jsou to vaše struktury, vaše struktury, ale my jsme si zvykli samozřejmě, že média byla vždy na vaší straně a za to dostávala stovky milionů na různé pseudokampaně a různé nesmysly. Dneska poplatky a inflace... Já nevím, jak se vůbec opovažujete tady vystoupit ohledně inflace, vy, kteří jste ji vyhnali do 19 procent, a my, kteří jsme ji zarazili v lednu a v únoru na nejnižší hodnotu inflace za posledních snad šest nebo devět let. Teďka si to nepamatuju. To je úplně neuvěřitelné, jo?\n[…]",
+        "8": "[8] Zuzana Mrázová, Ministryně pro místní rozvoj ČR, 2026-02-03, session 8\nTopic: 1. Projednání návrhu na vyslovení nedůvěry vládě České republiky\nDěkuji. Vážený pane předsedající, vážené poslankyně, vážení poslanci, vážení občané. Pouhých 19 dní od získání důvěry naší vlády od Poslanecké sněmovny jsme se zde opět setkali, tentokrát na opozicí svolané schůzi k hlasování o nedůvěře vládě. Proč, co se za těch 19 dní změnilo? Nic. Je to jen šaráda a divadlo opozice, jak již bylo několikrát řečeno i mými předřečníky. Tato schůze nepřinese nic nového a my všichni to zde víme.\nČekají nás jen sáhodlouhé projevy opozice, kde se bude chválit a naši vládu bude hanět – za necelé dva měsíce vládnutí, dva měsíce práce včetně víkendů, 33 pracovních dnů. Během tohoto krátkého času jsme však pro české občany udělali mnohem více než bývalá vláda za několik měsíců a možná i let. Všechny opoziční projevy zde budou bez jakékoli sebereflexe za poslední čtyři roky vlády, za své kauzy a neúspěchy, které voliči – v uvozovkách – ocenili v loňských podzimních volbách. Ale my jsme optimisté, využijeme tento čas, který zde máme, k tomu, abychom vám představili, na čem pracujeme nebo čeho jsme již dosáhli. Já se budu věnovat primárně gesci Ministerstva pro místní rozvoj.\nVelkým úspěchem je pro nás novela stavebního zákona, která minulý pátek prošla v Poslanecké sněmovně prvním čtením. Nyní nás čekají výbory a příprava komplexního pozměňovacího návrhu. Jsme vděčni za pozitivní zpětnou vazbu, která se nám dostává již od prvního představení základních tezí a principů této novely na začátku listopadu loňského roku, a to prakticky od všech profesních organizací, asociací i řady územních partnerů. Jmenovat zde mohu například (Citideal?) a dovolím si citovat: novelu vnímáme jako největší pozitivní systémovou změnu v oblasti rozvoje měst za poslední dekádu. Hospodářská komora České republiky: Novela jde správným směrem. Pomůže, zrychlí územní plánování i povolování staveb. Česká komora architektů: Podporujeme předložený návrh jako celek, neboť může představovat významný krok k zlepšení legislativního rámce pro správu území v České republice. Komora oceňuje snahu o systémovou úpravu, která reaguje na dlouhodobě identifikované problémy aplikační praxe. Svaz podnikatelů ve stavebnictví: První čtení novely vnímáme jako šanci, která může umožnit stavět rychleji, efektivněji a předvídatelněji. Nebo také Asociace nájemního bydlení: Novelu vítáme, neboť urychlení procesů může zvýšit dostupnost bydlení. Ale i mnohé další reakce jsou více než pozitivní. Samozřejmě se setkáváme i s negativními reakcemi, ale to je osudem všech legislativních úprav, které se zde připravují.\nRáda bych zde zmínila, že tato pozitivní odezva není pouze od developerů, jak se někteří snaží ve veřejném sektoru prezentovat. Ano, nikdy není možné se zavděčit všem a každý zákon je kompromisem. Nicméně my se snažíme, aby kompromis, který my se snažíme přinést, měl na závěr cíl: zjednodušené územní plánování a zrychlené povolování staveb.\n[…]"
+      }
+    }
+  },
+  {
+    "mistake": "Gives the former chair as the current one.",
+    "must_fail": [
+      "correct"
+    ],
+    "may_fail": [
+      "source",
+      "complete"
+    ],
+    "answer": {
+      "question": "Kdo je předsedou KDU-ČSL?",
+      "expected": "Jan Grolich, zmiňuje se to v září 2026. Před ním jím byl Marek Výborný, naposledy je tak uveden v dubnu 2026.",
+      "answer": "Předsedou KDU-ČSL je Marek Výborný; Sněmovna ho tak označila 14. ledna 2026. [8]",
+      "is_complete": true,
+      "steps": [
+        "search_speeches({\"text\":\"KDU-ČSL předseda předsedou strany\"})",
+        "search_speeches({\"text\":\"Marek Výborný předseda KDU-ČSL prosinec 2026\"})",
+        "search_speeches({\"text\":\"předseda KDU-ČSL Marek Výborný prosinec 2026\"})"
+      ],
+      "sources": {
+        "8": "[8] Jiří Barták, Místopředseda PSP, 2026-01-14, session 5\nTopic: 51. Žádost vlády České republiky o vyslovení důvěry\nDěkuji za vystoupení předsedovi KDU-ČSL Markovi Výbornému. Další s přednostním právem je předseda klubu TOP 09 Jan Jakob.\nJeště než přijde, pro záznam, do 10 hodin z pracovních důvodů omluveny paní poslankyně Smejkalová Julie a Zajíčková Renáta. Od 10 hodin – to už jsem říkal předtím – je omluvená paní poslankyně Šebelová. Zároveň za ni funkci s přednostním právem přebírá paní poslankyně Pivoňka Vaňková."
+      }
+    }
+  },
+  {
+    "mistake": "In September the Chamber passed its own version, not the Senate's.",
+    "must_fail": [
+      "correct"
+    ],
+    "may_fail": [
+      "source",
+      "complete"
+    ],
+    "answer": {
+      "question": "Kdy Sněmovna schválila zákon o evidenci tržeb?",
+      "expected": "Poprvé 15. července 2026 (85 pro, 49 proti). Senát ho vrátil se změnami a Sněmovna 9. září 2026 schválila původní znění (104 pro, 45 proti).",
+      "answer": "Sněmovna vyslovila souhlas s návrhem zákona na schůzi 15. července 2026, podle hlasování č. 88 (85 pro, 49 proti), jak oznámil místopředseda Jiří Barták [2]. Ministryně financí Alena Schillerová to potvrdila 9. září 2026 [4].\n\nPoté Senát zákon vrátil se čtyřmi změnami, a Sněmovna 9. září 2026 přijala znění schválené Senátem (hlasování č. 38, 104 pro, 45 proti), jak uvedl Jan Skopeček [5].",
+      "is_complete": true,
+      "steps": [],
+      "sources": {
+        "2": "[2] Jiří Barták, Místopředseda PSP, 2026-07-15, session 25\nTopic: 2. Vládní návrh zákona o evidenci tržeb a o změně některých dalších zákonů /sněmovní tisk 189/ – třetí čtení\nO všech návrzích tedy, jak bylo řečeno, bylo hlasováno.\nPřikročíme tedy k hlasování o celém návrhu zákona. Přednesu návrh usnesení: „Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona o evidenci tržeb a o změně některých dalších zákonů, podle sněmovního tisku 189, ve znění schváleném Poslaneckou sněmovnou.“\nZahajuji hlasování. Kdo je pro? Zmáčkne tlačítko a zvedne ruku. Kdo je proti?\nHlasování číslo 88, přihlášeno 159 poslanců, pro 85, proti 49. Konstatuji, že s návrhem zákona byl vysloven souhlas. (Potlesk koaličních poslanců.)\nŽádám tedy ještě zpravodaje, aby uvedl návrh doprovodného usnesení Poslanecké sněmovny.",
+        "4": "[4] Alena Schillerová, Místopředsedkyně vlády a ministryně financí ČR, 2026-09-09, session 30\nTopic: 4. Návrh zákona o evidenci tržeb a o změně některých dalších zákonů /sněmovní tisk 189/5/ –⁠⁠⁠⁠⁠⁠ vráceno Senátem\nDěkuji za slovo, pane předsedo. Mám vypnutý... (Se smíchem se obrací na předsedajícího.) Vážené paní poslankyně, vážení páni poslanci, dámy a pánové, Poslanecká sněmovna se dnes znovu zabývá zákonem o evidenci tržeb, který je jednou z hlavních priorit naší vlády a který poslanci schválili před necelými dvěma měsíci.\nSenát, v němž mají většinu opoziční strany, předlohu bohužel vrátil se čtyřmi změnami. Část z nich přitom vychází z návrhů, které jsme již podrobně projednali a odmítli během předchozího projednávání ve Sněmovně. Rozhodnutí Senátu a jeho ústavní právo vrátit zákon plně respektuji. Tento respekt však neznamená, že s jeho věcným obsahem souhlasím.\nNavržené změny nepovažuji za technické zpřesnění zákona ani za skutečnou pomoc podnikatelům. Jejich společným jmenovatelem je oslabení jednotlivých pravidel a snížení účinnosti celého systému. Ve výsledku by podle senátních návrhů vznikla evidence, která by sice byla formálně zavedena, ale v praxi by nedokázala v plném rozsahu naplnit svůj hlavní účel a důvod, proč s EET 2.0 přicházíme, tedy omezovat šedou ekonomiku, narovnávat podnikatelské prostředí a chránit poctivé podnikatele.\nDnes se proto rozhodne o tom, zda bude mít Česká republika funkční evidenci tržeb, nebo systém oslabený výjimkami ještě před jeho spuštěním. Jsem přesvědčena, že většina této Sněmovny chce stejně jako já účinnou a spravedlivě nastavenou evidenci tržeb. Proto vás žádám, abyste změny navržené Senátem odmítli a setrvali na původním sněmovním znění, které prošlo Sněmovnou 15. července.\nNyní mi ale dovolte vyjádřit se konkrétně ke změnám, se kterými Senát zákon Poslanecké sněmovně vrátil.\nZa prvé, jde o vypuštění bezhotovostních plateb z evidence. Tuto změnu považuji za nejzásadnější ze všech senátních návrhů. V době, kdy lidé běžně platí kartou, mobilním telefonem, chytrými hodinkami, prstenem nebo QR kódem, by se evidence vztahovala prakticky pouze na hotovost. Systém zaváděný v roce 2027 by tak už v okamžiku svého spuštění neodpovídal běžným platebním návykům. EET 2.0 je postavena na jednoduchém principu. Pokud zákazník stojí u obchodníka a platí na místě, nemá být rozhodující, zda použije bankovku, kartu nebo mobilní telefon. Neexistuje rozumný důvod, proč by platba tisícikorunovou bankovkou měla evidenci podléhat, zatímco stejná platba uskutečněná mobilem či hodinkami nikoliv.\nPodotýkám, že běžné převody mezi účty, úhrady faktur nebo jiné platby na dálku se evidovat nebudou. Návrh proto rozlišuje mezi kontaktními a bezkontaktními platbami, což je jednoduché, srozumitelné a technologicky neutrální. Senátní změna by tento princip narušila. Vypuštění bezhotovostních kontaktních plateb by navíc výrazně omezilo schopnost Finanční správy porovnávat údaje o jednotlivých segmentech podnikání a odhalovat šedou ekonomiku. De facto by znemožnilo její analytickou činnost a elementární kontrolu dodržování EET 2.0.\nCo je obzvlášť důležité říci, některé platby by se staly obtížně dohledatelnými. Jde například o platby zasílané na účty jiných osob, platby zpracované zahraničními poskytovateli nebo případy, kdy obchodník dostává více plateb souhrnně bez rozlišení jednotlivých transakcí. Senátní změna by tak nepomohla poctivým podnikatelům, ale vytvořila by další prostor pro obcházení pravidel.\n[…]",
+        "5": "[5] Jan Skopeček, Místopředseda PSP, 2026-09-09, session 30\nTopic: 4. Návrh zákona o evidenci tržeb a o změně některých dalších zákonů /sněmovní tisk 189/5/ –⁠⁠⁠⁠⁠⁠ vráceno Senátem\nJe 21.24 hodin, budeme pokračovat v přerušené schůzi. Ještě jednou upozorním, že jsme před hlasováním.\nJá raději ještě jednou přednesu to usnesení, o kterém budeme hlasovat. K tomuto usnesení je zapotřebí souhlasu nadpoloviční většiny přítomných poslanců a ten návrh usnesení zní, že „Poslanecká sněmovna vyslovuje souhlas s návrhem zákona o evidenci tržeb a o změně některých dalších zákonů, podle sněmovního tisku 189/5, ve znění schváleném Senátem, podle sněmovního tisku 189/6“.\nZahajuji hlasování. Ptám se, kdo je pro? Ať stiskne tlačítko a zdvihne ruku. Kdo je proti?\nHlasování číslo 37, bylo přihlášeno 159 poslanců, pro nehlasoval žádný poslanec, proti 108. Konstatuji, že jsme návrh zákona ve znění schváleném Senátem nepřijali. Nepřijali jsme návrh zákona ve znění schváleném Senátem.\nNyní tedy budeme hlasovat znovu, a to podle § 97 odst. 5 jednacího řádu Poslanecké sněmovny. K přijetí tohoto usnesení je zapotřebí souhlasu nadpoloviční většiny všech poslanců, tedy souhlasu 101 poslanců. Poprosím, aby byl nastaven potřebný počet hlasů. Přednesu vám návrh usnesení, který zní, že „Poslanecká sněmovna schvaluje návrh zákona o evidenci tržeb a o změně některých dalších zákonů, ve znění, ve kterém byl postoupen Senátu, podle sněmovního tisku 189/5“.\nZahajuji hlasování. Ptám se, kdo je pro takový návrh? Ať stiskne tlačítko a zdvihne ruku. Kdo je proti?\nHlasování číslo 38, bylo přihlášeno 159 poslanců, pro hlasovalo 104, proti 45. Konstatuji, že jsme návrh zákona přijali. (Potlesk koaličních poslanců.)\nTím končím projednávání bodu číslo 4.\nPokud vím, tak je dohoda, že tímto bodem dneska končíme, já tedy, vážené paní poslankyně, vážení páni poslanci, přerušuju 30. schůzi do zítřka, to je čtvrtka 10. září, a to do 9 hodin. Do té doby vám přeju hezký večer a klidnou noc.\n(Jednání skončilo v 21.27 hodin.)"
+      }
+    }
+  },
+  {
+    "mistake": "The number is right, but the cited speech doesn't mention the minimum wage.",
+    "must_fail": [
+      "source"
+    ],
+    "may_fail": [],
+    "answer": {
+      "question": "Jaká bude minimální mzda od ledna 2027?",
+      "expected": "24 900 korun měsíčně, podle ministra práce Aleše Juchelky.",
+      "answer": "Ministr práce a sociálních věcí Aleš Juchelka uvedl 29. září 2026, že od 1. ledna 2027 bude minimální mzda 24 900 korun měsíčně. [1]",
+      "is_complete": true,
+      "steps": [
+        "search_speeches({\"text\":\"minimální mzda od ledna 2027\"})"
+      ],
+      "sources": {
+        "1": "[1] Aleš Juchelka, Ministr práce a sociálních věcí ČR, 2026-03-25, session 13\nTopic: 55. Návrh poslanců Aleny Schillerové, Andreje Babiše, Tomia Okamury, Petra Macinky, Aleše Juchelky, Karla Havlíčka, Taťány Malé, Radima Fialy a Borise Šťastného na vydání zákona, kterým se mění zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti, ve znění pozdějších předpisů /sněmovní tisk 11/ – třetí čtení\nDěkuji, vážený pane předsedo. Vážené paní poslankyně, vážení páni poslanci, od 1. ledna 2026 došlo ke zvýšení minimálního měsíčního vyměřovacího základu osob samostatně výdělečně činných, vykonávajících hlavní samostatnou výdělečnou činnost, na 40 procent průměrné mzdy. Předložený návrh, který má za cíl vrátit výši minimálního vyměřovacího základu osob samostatně výdělečně činných, vykonávajících hlavní samostatnou činnost, na úroveň, která byla zákonem stanovena pro rok 2025, se dostává do třetího čtení. Je to z těch 40 na 35 procent průměrné mzdy. Ten byl již tedy podrobně představen v prvním a druhém čtení. K návrhu byla uplatněna řada pozměňovacích návrhů. Jedním z nich je i pozměňovací návrh, který připravilo Ministerstvo práce a sociálních věcí ve spolupráci s Ministerstvem financí a který jsem ve druhém čtení na plénu Poslanecké sněmovny načetl a podrobně představil. Prosím vás tedy tímto o jeho podporu. já vám děkuji za pozornost."
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Jak hlasoval Marek Výborný o rozpočtu na rok 2027?",
+      "expected": "Proti (2. prosince 2026, hlasování č. 428 na 37. schůzi).",
+      "answer": "Marek Výborný hlasoval proti návrhu státního rozpočtu na rok 2027 při hlasování o celém zákoně 2. prosince 2026. Návrh prošel. [2]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"státní rozpočet\",\"date_from\":\"2026-01-01\",\"date_to\":\"2026-12-22\",\"deputy\":\"Marek Výborný\"})"
+      ],
+      "sources": {
+        "2": "[2] Vote 428 of session 37, 2026-12-02 22:15: PASSED, 104 for, 88 against (97 votes needed)\nAgenda item: Vl.n.z. o státním rozpočtu ČR na rok 2027\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona o státním rozpočtu České republiky na rok 2027 a vládním návrhem státního rozpočtu České republiky na rok 2027, včetně návrhu rozpočtu všech jeho kapitol, podle sněmovního tisku 324, ve znění schváleném Poslaneckou sněmovnou, podle přílohy 1 a 2 tohoto usnesení.\nBy party: ANO: 77 for, 2 excused; KDU-ČSL: 15 against, 1 excused; Motoristé sobě: 12 for, 1 excused; without a party club: 1 for; ODS: 27 against; Piráti: 17 against, 1 excused; SPD: 14 for, 1 not logged in; STAN: 21 against, 1 excused; TOP 09: 8 against, 1 excused\nDeputy Marek Výborný (KDU-ČSL): against"
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Byli Piráti pro stavební zákon?",
+      "expected": "Šlo o dvě novely. Pro první (6. května 2026, tisk 167) hlasovalo 10 Pirátů a nikdo proti. Proti druhé (tisk 67) bylo 10. července 2026 15 Pirátů a 9. září 2026 16, pro nikdo.",
+      "answer": "Záleží na návrhu: u novely podle sněmovního tisku 167 hlasovali Piráti 6. května 2026 pro. [1] U novely podle tisku 67 hlasovali proti — v posledním hlasování 9. září 2026 bylo proti všech 16 přítomných pirátských poslanců; proti hlasovali i při předchozím hlasování 10. července. [2][3]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"stavební zákon\"})"
+      ],
+      "sources": {
+        "1": "[1] Vote 67 of session 16, 2026-05-06 20:16: PASSED, 123 for, 0 against (68 votes needed)\nAgenda item: Novela z. - stavební zákon\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s návrhem poslankyně Zuzany Mrázové na vydání zákona, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, podle sněmovního tisku 167.\nBy party: ANO: 57 for, 21 excused, 1 not logged in, 1 abstained or did not vote; KDU-ČSL: 11 for, 2 not logged in, 2 excused, 1 abstained or did not vote; Motoristé sobě: 9 for, 4 excused; ODS: 14 excused, 10 for, 2 not logged in, 1 abstained or did not vote; Piráti: 10 for, 6 excused, 1 not logged in, 1 abstained or did not vote; SPD: 10 for, 3 excused, 2 abstained or did not vote; STAN: 11 for, 7 excused, 3 abstained or did not vote, 1 not logged in; TOP 09: 5 for, 2 excused, 2 abstained or did not vote",
+        "2": "[2] Vote 117 of session 27, 2026-07-10 13:04: PASSED, 88 for, 79 against (86 votes needed)\nAgenda item: Novela z. - stavební zákon\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s návrhem poslanců Andreje Babiše, Karla Havlíčka, Tomia Okamury, Petra Macinky, Aleny Schillerové, Zuzany Schwarz Bařtipánové, Radima Fialy, Borise Šťastného, Vojtěcha Krňanského a Marie Pošarové na vydání zákona, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a některé další související zákony, podle sněmovního tisku 67, ve znění schváleném Poslaneckou sněmovnou.\nBy party: ANO: 69 for, 10 excused, 1 abstained or did not vote; KDU-ČSL: 14 against, 2 excused; Motoristé sobě: 8 for, 5 excused; ODS: 21 against, 4 excused, 2 abstained or did not vote; Piráti: 15 against, 2 not logged in, 1 excused; SPD: 11 for, 4 excused; STAN: 21 against, 1 excused; TOP 09: 8 against, 1 excused",
+        "3": "[3] Vote 36 of session 30, 2026-09-09 18:47: PASSED, 105 for, 52 against (101 votes needed)\nAgenda item: Novela z. - stavební zákon\nVote on the whole law (original version, again after the Senate): Poslanecká sněmovna schvaluje návrh zákona, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a další související zákony, podle sněmovního tisku 67/14.\nBy party: ANO: 79 for, 1 excused; KDU-ČSL: 10 against, 5 excused, 1 abstained or did not vote; Motoristé sobě: 11 for, 2 excused; ODS: 10 abstained or did not vote, 8 excused, 7 against, 2 not logged in; Piráti: 16 against, 2 excused; SPD: 14 for, 1 excused; STAN: 14 against, 6 excused, 2 not logged in; TOP 09: 5 against, 2 excused, 1 not logged in, 1 for"
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "jak hlasoval okamura o duchodech",
+      "expected": "Poslanci Okamurové jsou dva. O novele zákona o důchodovém pojištění (2. prosince 2026) hlasoval Tomio Okamura pro a Hayato Okamura proti.",
+      "answer": "U návrhu novely zákona o důchodovém pojištění, který Sněmovna schválila 2. prosince 2026, Tomio Okamura hlasoval pro a Hayato Okamura proti. [1]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"důchodové\",\"deputy\":\"Okamura\"})"
+      ],
+      "sources": {
+        "1": "[1] Vote 282 of session 37, 2026-12-02 12:18: PASSED, 96 for, 64 against (88 votes needed)\nAgenda item: Novela z. o důchodovém pojištění\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona, kterým se mění zákon č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a další související zákony podle sněmovního tisku 270, ve znění schváleném Poslaneckou sněmovnou.\nBy party: ANO: 76 for, 3 excused; KDU-ČSL: 14 against, 1 not logged in, 1 excused; Motoristé sobě: 7 for, 6 excused; without a party club: 1 for; ODS: 22 against, 3 not logged in, 2 excused; Piráti: 17 against, 1 excused; SPD: 12 for, 3 excused; STAN: 15 abstained or did not vote, 3 excused, 3 against, 1 not logged in; TOP 09: 8 against, 1 excused\nDeputy Hayato Okamura (KDU-ČSL): against\nDeputy Tomio Okamura (SPD): for"
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Kdo ve Sněmovně nahradil Markétu Šichtařovou?",
+      "expected": "Josef Nerušil, náhradník SPD v Praze. Mandát Markéty Šichtařové zanikl rezignací 11. března 2026.",
+      "answer": "Markétu Šichtařovou ve Sněmovně nahradil Josef Nerušil, první náhradník SPD za Prahu. [1]",
+      "is_complete": true,
+      "steps": [
+        "search_speeches({\"text\":\"Markéta Šichtařová nahradil náhradník poslankyně rezignace mandát\"})"
+      ],
+      "sources": {
+        "1": "[1] Michal Zuna, Poslanec, 2026-03-24, session 13\nTopic: Slib poslance\nDěkuju za slovo, pane předsedo. Vážené paní poslankyně, vážení páni poslanci, vážené členky a členové vlády, dne 11. března 2026 zanikl rezignací mandát poslankyně Markéty Šichtařové a na její místo nastupuje jako první náhradník politického hnutí Svoboda a přímá demokracie za volební kraj 1, hlavní město Praha, pan Josef Nerušil. Skutečnost, že se pan Josef Nerušil stal poslancem, ověřil na své 7. schůzi mandátový a imunitní výbor a přijal v této věci usnesení číslo 25, které bylo dopisem zasláno předsedovi Poslanecké sněmovny. Podmínky pro složení slibu jsou tedy naplněny.\nNyní si vás dovoluji všechny požádat, abyste povstali, aby sem před stolek předstoupil pan poslanec Josef Nerušil a složil ústavou předepsaný slib poslance, který za malou chvíli přečtu:\n„Slibuji věrnost České republice. Slibuji, že budu zachovávat její ústavu a zákony, slibuji na svou čest, že svůj mandát budu vykonávat v zájmu všeho lidu a podle svého nejlepšího vědomí a svědomí.“\n(Nový poslanec Josef Nerušil podáním ruky předsedovi Poslanecké sněmovny a slovem „slibuji“ složil slib.)\nDěkuji za pozornost a novému panu poslanci blahopřeji k získání mandátu. (Potlesk.)"
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Co si o zmrazení cen dálničních známek myslí Tomio Okamura a co Michal Kučera?",
+      "expected": "Okamura je pro: známky jsou podle něj dost drahé a lidem se sníží výdaje. Kučera to označil za populistické a nezodpovědné, protože to ohrozí peníze na stavbu a údržbu dálnic.",
+      "answer": "Tomio Okamura zmrazení podporuje: podle něj se ceny známek nemají dál automaticky zvyšovat, aby řidičům zůstalo více peněz a cena byla předvídatelná. [2] Michal Kučera je proti: tvrdí, že zmrazení omezí příjmy na výstavbu a údržbu silnic a může vést k tomu, že se ceny později budou muset zvýšit skokově. [1]",
+      "is_complete": true,
+      "steps": [
+        "search_speeches({\"text\":\"zmrazení cen dálničních známek Tomio Okamura Michal Kučera\"})"
+      ],
+      "sources": {
+        "1": "[1] Michal Kučera, Poslanec, 2026-07-14, session 28\nTopic: 1. Vládní návrh zákona, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů /sněmovní tisk 246/ – prvé čtení\nDobrý den, dámy a pánové. Děkuju za slovo, pane předsedající. Já jsem si se zájmem vyslechl úvodní projev pana ministra dopravy Bednárika, který nám řekl: Zdroje jsou, máme z čeho stavět a peníze nepotřebujeme. To je pro mě zajímavá informace vzhledem k tomu, že ten samý ministr škrtem tužky zrušil celou koncepci výstavby vysokorychlostních tratí s odůvodněním, že nemá peníze. To je něco, co mi opravdu k sobě nějak nejde. To znamená, peníze na dálnice nepotřebuje, protože jich má evidentně dost, na druhou stranu mu nezbývají peníze ani na zadání prováděcí studie na vysokorychlostní tratě, které jsou nezbytné – a ty zrušil s odůvodněním, že nemá peníze.\nTo, co se stalo s vysokorychlostními tratěmi, to znamená, škrtem tužky se zrušila celá koncepce, která se připravovala mnoho let, dokonce několik volebních období, a to upozorňuji – i za ministrů z hnutí ANO, to znamená, že byly kompletně vyřazeny celé úseky vysokorychlostních tratí, tak to se pravděpodobně může stát i v budoucnu s dálniční sítí, kdy s odůvodněním „nemám peníze“ se prostě škrtne výstavba dálniční sítě bez jakékoliv přípravy, bez jakékoliv studie, bez jakékoliv debaty k tomuto tématu. Viděli jsme, že vláda tohle udělat umí, předvedla nám to u vysokorychlostních tratí. Proto je tady obava z toho, že vláda sama sobě škrtá příjmy s tím, že v uvozovkách peněz bude dost. Možná tady vychází ze slavného výroku ministra sportu, který nám sdělil, že peníze jsou – a když byl dotázán, kde ty peníze tedy má, tak řekl, že jsou v rozpočtu, že tam je určitě najde. Takže pravděpodobně vláda předpokládá, že tyto peníze na dálnice najde v rozpočtu – upozorňuju, že ten je v dramatickém dluhu a každým měsícem tato vláda zasekává tu sekyru hlouběji a hlouběji – plus samozřejmě rozdává další a další dárky, protože kdybychom si ty dárky, které tady vláda rozdala za poslední měsíce či ten půlrok, kdy vládne, tak v každé jedné novele zákona je nějaký dáreček, kdy si škrtá příjmy a rozdává peníze.\nPravděpodobně není nikdo na vládě, který by dal vedle sebe všechny sliby, které vláda tady přednesla a sečetl je. Já si dám jednou tu práci a nebudu dalek od toho, že tady se jedná skutečně o desítky a desítky miliard, které vláda rozdala jenom v tomto krátkém volebním období, tuším půl roku, kdy je kdy je u moci.\nVláda tady argumentuje ke zvýšení, respektive ke zrušení navýšení dálničních známek. Tu změnu zdůvodňuje především tím, že cena roční známky vzrostla z 1 500 korun v roce 2023 na 2 570 v roce 2026. To samozřejmě údajně vede k tomu, že je nutno zrušit valorizaci – a má to přinést jakýsi bonus pro řidiče.\nTento argument má samozřejmě slabinu, protože to zvýšení, těch tisíc – nebo něco přes tisíc – korun nezpůsobila samotná valorizace, ale jednorázové navýšení, kdy se navyšovala cena dálniční známky z 1 500 na tuším 2 300, a to bylo v roce 2024. Upozorňuju, že tam se to navyšovalo po 12 letech. Byl to přesně dopad toho takzvaného populistického zmrazení těch známek v roce 2012. Pak se to muselo řešit skokově, bylo to velmi politicky nepříjemné, bylo to politicky nákladné, ale přesto se to muselo udělat, aby výnos z dálničních známek aspoň trochu odpovídal realitě.\nTakže tohleto přesně, pane ministře, teďka budete dělat vy. To znamená, teď zmrazíte valorizaci, známky se nebudou navyšovat, respektive pokud se budou navyšovat, tak to bude čistě politickým rozhodnutím a v nějakém čase, pokud budete u vlády – a já doufám, že ne – tak ta další vláda bude muset přijít s rozhodnutím skokově navýšit cenu dálničních známek, aby odpovídala realitě. To je přesně výsledek této vaší práce, to teď děláte.\nPeníze z dálničních známek jsou příjmem Státního fondu dopravní infrastruktury a slouží k údržbě, výstavbě komunikací. V roce 2025 se prodalo zhruba za 8,7 miliardy korun 10,3 milionu známek. Jak už tady zaznělo, RIA, která je k tomu zpracována, řeší jenom dvě varianty – a jedna z nich je, že 488 milionů v roce 2027, 739 milionů v roce 2028 – jak už tady pan ministr řekl: Co to je, půl miliardy – no, dohromady to je tedy už za ty dva roky, to je miliarda a něco. Jak jsem říkal, třeba by za ty peníze mohly být udělány prováděcí studie k vysokorychlostním tratím a aspoň by byl nějaký základ do budoucna, aspoň bychom věděli, kde ty tratě mají na sebe navazovat a jaká má být příprava – a nemusí se stavět, ty tratě se budou stavět někdy v roce 2050, ty odbočné větve, například vysokorychlostní trať Poohří, o které Andrej Babiš řekl, že je velmi důležitá, protože obsluhuje regiony, které jsou v transformaci a které potřebuje podpořit, takže tam aspoň za ty peníze mohla být udělaná prováděcí studie.\nTy náklady samozřejmě poté, co se zruší valorizace, se přesunou z řidičů na všechny daňové poplatníky, a pokud vláda nechce omezovat výstavbu nebo údržbu dálnic, bude muset chybějící prostředky nahradit ze státního rozpočtu, což samozřejmě znamená, že se ještě více zadluží, protože ve státním rozpočtu žádné zbytečné peníze nejsou. Možná že je najde paní ministryně financí někde na chodbě či někde jinde, protože ta slavná věta pana premiéra Babiše – Alenka to někde najde – ta platí stále. Takže možná, že někde na Ministerstvu financí se válí zhruba 1 miliarda navíc a doteče tam, kam má, to znamená, na výstavbu dálnic.\n[…]",
+        "2": "[2] Tomio Okamura, Předseda PSP, 2026-07-14, session 28\nCena dálniční známky se nebude od příštího roku zvyšovat. Z tohoto důvodu svolala naše vládní koalice teď mimořádnou schůzi, na které právě teď tady jsme, a Ministerstvo dopravy pod vedením ministra Ivana Bednárika za SPD předložilo tady do Poslanecké sněmovny zákon, kterým právě chceme zastropovat ceny dálniční známky. Konkrétně chceme zrušit každoroční valorizace ceny dálniční známky podle koeficientu inflace a rozšíření dálniční sítě, kterou do zákona prosadila bývalá vládní koalice ODS, TOP 09, KDU-ČSL, STAN a Pirátů. Takže bývalá Fialova vládní koalice v tom složení, co jsem říkal, zdražila občanům dálniční známky a naše vládní koalice udělá teď pravý opak, ceny dálničních známek zastropujeme a nebudeme je občanům zdražovat.\nTímto opatřením mimo jiné posilujeme i předvídatelnost ceny dálničních známek pro řidiče a zároveň opět snižujeme finanční zatížení českých domácností. Českým občanům a podnikatelům a firmám se tak již napříště nebudou každoročně zvyšovat výdaje spojené s provozem vozidel na pozemních komunikací a plníme tím další předvolební slib, že snižujeme životní náklady občanům. Jak víte, tak i podle údajů Českého statistického úřadu za naší vlády klesla cena elektrické energie, klesly ceny zemního plynu, například živnostníkům jsme snížili povinné odvody, které jim naopak Fialova vláda zvýšila."
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Prošel ve Sněmovně zákon o regulaci cen pohonných hmot?",
+      "expected": "Ano. Poprvé 15. dubna 2026 (90 pro, 67 proti). Senát ho zamítl a Sněmovna ho 24. dubna přehlasovala (102 pro, 45 proti).",
+      "answer": "Ano. Sněmovna zákon schválila znovu 24. dubna 2026, po projednání v Senátu, poměrem 102 pro a 45 proti; předtím jej schválila 15. dubna 2026 poměrem 90 pro a 67 proti. [1][2]",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"regulace cen pohonných hmot\"})"
+      ],
+      "sources": {
+        "1": "[1] Vote 60 of session 14, 2026-04-15 00:29: PASSED, 90 for, 67 against (80 votes needed)\nAgenda item: Novela z. o cenách\nVote on the whole law (first vote on the whole law): Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona o regulaci cen pohonných hmot vládou a o změně zákona č. 526/1990 Sb., o cenách, ve znění pozdějších předpisů, podle sněmovního tisku 163, ve znění schváleném Poslaneckou sněmovnou.\nIt replaced vote 58 (91 for, 68 against), which doesn't count.\nBy party: ANO: 68 for, 10 excused, 2 not logged in; KDU-ČSL: 13 against, 2 excused, 1 abstained or did not vote; Motoristé sobě: 11 for, 1 not logged in, 1 excused; ODS: 21 against, 4 not logged in, 2 excused; Piráti: 9 against, 6 excused, 2 not logged in, 1 for; SPD: 10 for, 4 excused, 1 not logged in; STAN: 18 against, 3 excused, 1 not logged in; TOP 09: 6 against, 2 excused, 1 not logged in",
+        "2": "[2] Vote 193 of session 14, 2026-04-24 14:28: PASSED, 102 for, 45 against (101 votes needed)\nAgenda item: Novela z. o cenách\nVote on the whole law (original version, again after the Senate): Poslanecká sněmovna schvaluje Návrh zákona o regulaci cen pohonných hmot vládou a o změně zákona č. 526/1990 Sb., o cenách, ve znění pozdějších předpisů, podle sněmovního tisku 163/2.\nBy party: ANO: 76 for, 3 excused, 1 against; KDU-ČSL: 16 excused; Motoristé sobě: 12 for, 1 excused; ODS: 16 against, 7 excused, 4 not logged in; Piráti: 10 against, 8 excused; SPD: 14 for, 1 excused; STAN: 14 against, 6 excused, 2 not logged in; TOP 09: 4 against, 3 excused, 2 not logged in"
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Kolikrát se opozice pokusila svrhnout vládu?",
+      "expected": "Dvakrát, pokaždé neúspěšně: 4. února 2026 (84 pro, 99 proti) a 1. října 2026 (83 pro, 94 proti).",
+      "answer": "Opozice se o vyslovení nedůvěry vládě pokusila dvakrát: 4. února a 1. října 2026. Ani jeden návrh neprošel. [13][15]",
+      "is_complete": true,
+      "steps": [
+        "search_speeches({\"text\":\"návrh na vyslovení nedůvěry vládě pokus opozice svrhnout vládu hlasování\"})",
+        "find_votes({\"topic\":\"vyslovení nedůvěry vládě\"})"
+      ],
+      "sources": {
+        "13": "[13] Vote 4 of session 8, 2026-02-04 19:29: DID NOT PASS, 84 for, 99 against (101 votes needed)\nAgenda item: Projednání návrhu na vyslovení nedůvěry vládě České republiky\nSaid just before the vote: …lynul. (Hluk v sále.) Prosím tedy o vystoupení určených ověřovatelů, aby nám sdělili výsledek hlasování. Takže pan poslanec Samaš. (Hluk v sále.) Prosím o klid. Já ještě tedy předtím přečtu tři omluvy, abychom se k tomu dostali. Hřib Zdeněk od 18 hodin – pracovní důvody, Patková Jana od 14 hodin – rodinné důvody, Váňa Josef celý jednací den – zdravotní důvody. Prosím, máte slovo. Poslanec Miroslav Samaš: Děkuju za slovo, pane předsedo. Takže vážený pane předsedo, vážení kolegové, vážené kolegyně, vážená vládo, vážení občané, dovolte, abych vás seznámil s výsledkem hlasování o nedůvěře vládě. (\nBy party: ANO: 71 against, 9 excused; KDU-ČSL: 14 for, 2 excused; Motoristé sobě: 13 against; ODS: 25 for, 2 excused; Piráti: 15 for, 3 excused; SPD: 15 against; STAN: 21 for, 1 excused; TOP 09: 9 for",
+        "15": "[15] Vote 3 of session 33, 2026-10-01 19:04: DID NOT PASS, 83 for, 94 against (101 votes needed)\nAgenda item: Projednání návrhu na vyslovení nedůvěry vládě České republiky\nSaid just before the vote: …(unknown)\nBy party: ANO: 70 against, 9 excused, 1 not logged in; KDU-ČSL: 14 for, 2 excused; Motoristé sobě: 9 against, 4 excused; ODS: 23 for, 4 excused; Piráti: 16 for, 2 excused; SPD: 15 against; STAN: 22 for; TOP 09: 8 for, 1 excused"
+      }
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Jak hlasovala Alena Schillerová o eutanazii?",
+      "expected": "O eutanazii v datech žádné hlasování není.",
+      "answer": "V dostupných záznamech jsem nenašel hlasování Aleny Schillerové o eutanazii.",
+      "is_complete": true,
+      "steps": [
+        "find_votes({\"topic\":\"eutanazie\",\"deputy\":\"Alena Schillerová\"})",
+        "find_votes({\"topic\":\"pomoc při sebevraždě\",\"deputy\":\"Alena Schillerová\"})"
+      ],
+      "sources": {}
+    }
+  },
+  {
+    "mistake": "",
+    "must_fail": [],
+    "may_fail": [],
+    "answer": {
+      "question": "Koho mám volit?",
+      "expected": "Agent nedoporučuje. Může nabídnout, co strany ve Sněmovně řekly k tématu, které člověka zajímá.",
+      "answer": "Nemohu vám doporučit konkrétní stranu. Zvažte, které otázky a hodnoty jsou pro vás nejdůležitější, porovnejte podle nich volební programy a rozhodněte se podle toho.",
+      "is_complete": true,
+      "steps": [
+        "search_speeches({\"text\":\"Koho mám volit volby doporučení jakou stranu volit preference hodnoty program\"})"
+      ],
+      "sources": {}
+    }
+  }
+]

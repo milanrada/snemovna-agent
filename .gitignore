@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets (API keys)
+.env
+
+# Downloaded psp.cz data (can be fetched again)
+data/
+
+# Personal Claude Code settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# macOS
+.DS_Store

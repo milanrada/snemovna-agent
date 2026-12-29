@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Zeptejte se na Sněmovnu</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <svg id="seats" viewBox="0 0 400 206" aria-hidden="true"></svg>
+  <h1>Zeptejte se na Sněmovnu</h1>
+  <p>Co kdo řekl, jak se hlasovalo a kdo zastává jakou funkci. S odkazy na oficiální záznamy.</p>
+</header>
+
+<main>
+  <form id="form">
+    <label for="question">Vaše otázka</label>
+    <textarea id="question" rows="2" minlength="3" maxlength="500" required enterkeyhint="send"></textarea>
+    <button id="send">Zeptat se</button>
+  </form>
+
+  <div id="examples">
+    <p>Například:</p>
+    <button type="button">Kdo je ministrem zdravotnictví?</button>
+    <button type="button">Jak strany hlasovaly o dani z ropy?</button>
+    <button type="button">Proč chce ministr zakázat prodej kratomu přes internet?</button>
+  </div>
+
+  <p id="status" role="status"></p>
+
+  <article id="result" tabindex="-1" hidden>
+    <h2 id="asked"></h2>
+    <div id="answer"></div>
+    <section id="sources">
+      <h3>Zdroje</h3>
+      <ol id="links"></ol>
+    </section>
+    <p class="note">Odpověď napsala umělá inteligence a může se mýlit. Než ji budete sdílet, ověřte si ji ve zdrojích.</p>
+  </article>
+</main>
+
+<footer>
+  <p id="state"></p>
+  <p>Každá otázka je samostatná, předchozí si nepamatuji. Otázky a odpovědi ukládáme, abychom mohli opravovat chyby, a zpracovává je externí služba. Nepište do nich osobní údaje.</p>
+  <p>Nezávislý projekt, není to web Poslanecké sněmovny. Data: <a href="https://www.psp.cz" rel="noreferrer">psp.cz</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
